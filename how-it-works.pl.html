@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#faf8f3" />
+    <title>Jak liczony jest wykres · Born Eight</title>
+    <meta name="description" content="Jak Born Eight liczy wykres czterech filarów: prawdziwe terminy słoneczne, prawdziwy czas słoneczny, rachuba dni, dziesięciu bogów, równowaga, dekady, krzywa pomyślności i&nbsp;dopasowanie. Wszystko na twoim urządzeniu." />
+    <meta name="author" content="Vardius" />
+    <meta property="og:title" content="Jak liczony jest wykres · Born Eight" />
+    <meta property="og:description" content="Prawdziwa astronomia, klasyczne reguły i&nbsp;wyniki liczone jawnie. Twoje dane urodzenia nigdy nie opuszczają urządzenia." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://borneight.com/how-it-works.pl.html" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="alternate" hreflang="en" href="https://borneight.com/how-it-works.html" />
+    <link rel="alternate" hreflang="ko" href="https://borneight.com/how-it-works.ko.html" />
+    <link rel="alternate" hreflang="ja" href="https://borneight.com/how-it-works.ja.html" />
+    <link rel="alternate" hreflang="pl" href="https://borneight.com/how-it-works.pl.html" />
+    <link rel="alternate" hreflang="x-default" href="https://borneight.com/how-it-works.html" />
+    <script type="module" crossorigin src="/assets/index-DBFP70PD.js"></script>
+    <script type="module" crossorigin src="/assets/article-mcTxEiMp.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BV-ZxZVc.css">
+  </head>
+  <body>
+    <div aria-hidden="true" class="pointer-events-none fixed inset-x-0 top-0 z-50 bg-paper" style="height: max(4px, var(--inset-top))">
+      <div class="flex h-1 w-full"><span class="flex-1 bg-wood"></span><span class="flex-1 bg-fire"></span><span class="flex-1 bg-earth"></span><span class="box-border flex-1 border-y border-ink bg-metal"></span><span class="flex-1 bg-water"></span></div>
+    </div>
+
+    <header class="mx-auto flex max-w-2xl items-center justify-between gap-4 px-6 pt-[calc(var(--inset-top)+1.75rem)]">
+      <a href="./" class="inline-flex items-center gap-2.5 rounded-md text-ink no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-seal">
+        <img src="/icon.svg" alt="" aria-hidden="true" width="40" height="40" class="shrink-0" />
+        <span class="font-display text-xl font-semibold tracking-tight">Born Eight</span>
+      </a>
+      <a href="app/" class="inline-flex min-h-11 items-center gap-1 rounded-md px-2 text-[15px] font-semibold text-ink underline decoration-1 underline-offset-4 focus-visible:outline-2 focus-visible:outline-seal">Otwórz aplikację</a>
+    </header>
+
+    <main class="mx-auto flex max-w-2xl flex-col gap-14 px-6 pt-12 pb-16">
+      <div class="relative flex flex-col gap-4 pr-8">
+        <p class="m-0 text-xs font-semibold tracking-[0.12em] text-ink-2 uppercase">Pod maską</p>
+        <h1 class="m-0 font-display text-[40px] leading-[1.05] font-medium tracking-tight sm:text-[52px]">Jak liczony jest wykres</h1>
+        <p class="m-0 max-w-[34rem] text-[19px] leading-normal text-ink-2">Prawdziwa astronomia, klasyczne reguły i&nbsp;wyniki liczone jawnie. Wszystko na twoim urządzeniu.</p>
+        <span aria-hidden="true" lang="ko" class="pointer-events-none absolute top-1 right-0 font-hanja text-xs leading-none font-medium tracking-[0.2em] text-ink-2 [writing-mode:vertical-rl]">계산하는 방법</span>
+      </div>
+
+      <section class="flex flex-col gap-4" aria-labelledby="moment">
+        <h2 id="moment" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">1</span>Chwila narodzin <span lang="ko" class="font-hanja text-base font-medium text-ink-2">절기</span></h2>
+        <p class="m-0 text-[15px] text-ink-2">Położenie słońca wyznacza rok i&nbsp;miesiąc.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Położenie słońca jest liczone na dokładną chwilę narodzin.</b> Skrócony szereg VSOP87 (standard z&nbsp;<em>Astronomical Algorithms</em> Meeusa) z&nbsp;nutacją, aberracją i&nbsp;ΔT, więc terminy słoneczne wypadają najwyżej mniej więcej minutę od opublikowanych.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Rok zaczyna się z&nbsp;Początkiem Wiosny (입춘)</b>, kiedy słońce dochodzi do 315°, zwykle 3&nbsp;lub 4&nbsp;lutego. Data urodzenia sprzed tej chwili należy do poprzedniego roku.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Miesiące wyznacza dwanaście terminów słonecznych</b>, co 30° drogi słońca, a&nbsp;nie miesiące kalendarzowe. Pień miesiąca wynika z&nbsp;pnia roku według reguły pięciu tygrysów.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="solar">
+        <h2 id="solar" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">2</span>Prawdziwy czas słoneczny <span lang="ko" class="font-hanja text-base font-medium text-ink-2">진태양시</span></h2>
+        <p class="m-0 text-[15px] text-ink-2">Zegar jest poprawiany, zanim odczyta się dzień i&nbsp;godzinę.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Długość geograficzna miejsca urodzenia</b> przesuwa zegar o&nbsp;cztery minuty na każdy stopień odległości od południka strefy. W&nbsp;Seulu słońce spóźnia się o&nbsp;około 32 minuty względem koreańskiego czasu urzędowego.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Równanie czasu</b> dodaje sezonowe wahanie słońca, do około 16 minut w&nbsp;jedną albo drugą stronę, z&nbsp;tego samego położenia słońca.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Strefy czasowe i&nbsp;czas letni</b> pochodzą z&nbsp;bazy stref czasowych na twoim urządzeniu, łącznie z&nbsp;dawnymi regułami, więc narodziny w&nbsp;Seulu w&nbsp;1955 roku albo latem w&nbsp;Warszawie dostają takie przesunięcie, jakie wtedy obowiązywało. Godzinę, którą zegary przeskoczyły, czyta się z&nbsp;przesunięciem sprzed zmiany (02:30 staje się 03:30 czasu letniego); godzinę, która wystąpiła dwa razy, liczy się według pierwszego razu.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Dzień zmienia się o&nbsp;słonecznej północy</b>, a&nbsp;23:00–00:59 to godzina Szczura. Opcja przy pytaniu o&nbsp;miejsce urodzenia zostawia czas z&nbsp;zegara bez zmian, dla tych, którzy czytają wykres bez poprawki.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="table">
+        <h2 id="table" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">3</span>Filary i&nbsp;to, co w&nbsp;nich siedzi <span lang="ko" class="font-hanja text-base font-medium text-ink-2">십성 · 십이운성</span></h2>
+        <p class="m-0 text-[15px] text-ink-2">Klasyczne tabele, przed jakąkolwiek interpretacją.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Filar dnia</b> pochodzi z&nbsp;sześćdziesięciodniowej rachuby zakotwiczonej w&nbsp;numerze dnia juliańskiego (1&nbsp;października 1949 był dniem <span lang="ko">甲子</span>). Filar godziny używa dwugodzinnych gałęzi, a&nbsp;jego pień wyznacza reguła pięciu szczurów; między 23:00 a&nbsp;północą godzina Szczura należy już do cyklu następnego dnia, więc jej pień idzie za następnym dniem, a&nbsp;filar dnia zachowuje swoją datę.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Dziesięciu bogów</b> porównuje każdy pień, a&nbsp;także główny ukryty pień każdej gałęzi, z&nbsp;mistrzem dnia według żywiołu i&nbsp;biegunowości.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Etapy życia</b> (십이운성) idą za pniem dnia przez kolejne gałęzie: pnie yang naprzód od swojej gałęzi <span lang="ko">長生</span>, pnie yin wstecz. <b class="font-semibold">Ukryte znaki</b> (지장간) są podane w&nbsp;klasycznej kolejności 여기, 중기, 정기, każdy ze swoją rolą i&nbsp;etapem życia na gałęzi dnia.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Powiązania</b> między filarami: dla pni więzi (<span lang="ko">合</span>) i&nbsp;napięcia (<span lang="ko">沖</span>); dla gałęzi sześć harmonii (<span lang="ko">六合</span>), sojusze (<span lang="ko">三合</span>, a&nbsp;<span lang="ko">半合</span> tylko ze środkowym zwierzęciem), zderzenia, kary (<span lang="ko">刑</span>), pęknięcia (<span lang="ko">破</span>), szkody (<span lang="ko">害</span>), urazy (<span lang="ko">怨嗔</span>) i&nbsp;bramy duchów (<span lang="ko">鬼門</span>). Sprawdzone na dwóch wykresach z&nbsp;koreańskiej aplikacji 만세력.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Cechy szczególne</b> (신살) biorą się ze zwykłych tabel: Kwiat Brzoskwini, Koń Podróżny i&nbsp;Baldachim ze zwierząt roku i&nbsp;dnia, Szlachetny Opiekun, Ostrze i&nbsp;Uczony z&nbsp;pnia dnia, Cnota Księżyca i&nbsp;Cnota Nieba z&nbsp;miesiąca, a&nbsp;Pustka (공망) z&nbsp;dziesiątki, do której należy filar dnia.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="strength">
+        <h2 id="strength" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">4</span>Żywioły i&nbsp;równowaga <span lang="ko" class="font-hanja text-base font-medium text-ink-2">오행 · 신강</span></h2>
+        <p class="m-0 text-[15px] text-ink-2">Najpierw liczenie, potem ważony wynik.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Rozkład żywiołów</b> liczy osiem widocznych znaków, pnie i&nbsp;gałęzie tak samo.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Równowaga</b> to wynik w&nbsp;skali do 100: zwierzę miesiąca liczy się za 40, zwierzę dnia za 15, pozostałe pnie po 10, a&nbsp;pozostałe zwierzęta po 7,5. Własny żywioł mistrza dnia liczy się w&nbsp;całości, a&nbsp;żywioł, który go karmi, w&nbsp;85%. 55 i&nbsp;więcej to wykres silny, 40 i&nbsp;mniej łagodny, a&nbsp;pomiędzy zrównoważony. Z&nbsp;tego wynikają żywioły, które ci służą: silny mistrz dnia lubi to, co z&nbsp;niego czerpie, łagodny to, co go karmi, a&nbsp;zrównoważony wykres, który i&nbsp;tak lekko przechyla się na jedną stronę od 50, dostaje delikatne wsparcie od strony przeciwnej. To, którego żywiołu wykres nie ma wcale, nie odgrywa tu żadnej roli.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="timing">
+        <h2 id="timing" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">5</span>Czas <span lang="ko" class="font-hanja text-base font-medium text-ink-2">대운 · 세운 · 일진</span></h2>
+        <p class="m-0 text-[15px] text-ink-2">Dekady, krzywa oraz lata, miesiące i&nbsp;dni.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Dekady</b> idą naprzód u&nbsp;mężczyzn urodzonych w&nbsp;roku yang i&nbsp;u&nbsp;kobiet urodzonych w&nbsp;roku yin, a&nbsp;w&nbsp;pozostałych przypadkach wstecz. Wiek, w&nbsp;którym zaczyna się pierwsza, to liczba dni kalendarzowych do najbliższego terminu słonecznego, z&nbsp;oboma końcami włącznie, podzielona przez trzy, z&nbsp;resztą dwa zaokrągloną w&nbsp;górę. Tak wychodzi wiek, który pokazują koreańskie aplikacje 만세력. Oba końce są datowane według zegara, którego używa filar dnia.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Krzywa pomyślności</b> ocenia każdą dekadę, zaczynając od 50: w&nbsp;górę albo w&nbsp;dół zależnie od tego, jak jej żywioły pasują do twojego mistrza dnia, trochę za odcień jej roli i&nbsp;trochę za to, jak jej zwierzę dogaduje się z&nbsp;twoim zwierzęciem dnia.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Lata, miesiące i&nbsp;dni</b> czyta się tak samo: rola ich pnia nadaje temat, a&nbsp;ich zwierzę jest sprawdzane wobec twoich zwierząt roku i&nbsp;dnia pod kątem zderzeń, harmonii (jednej z&nbsp;sześciu harmonii albo sojuszu ze środkowym zwierzęciem) i&nbsp;lat gwiazd. Jeśli powiesz, czym wypełniasz dni („Uczę się”, „Pracuję”, „W&nbsp;domu z&nbsp;rodziną” albo „Coś pomiędzy”), rola każdego dnia jest czytana też dla trzech tematów, które się wtedy liczą, takich jak nauka, pieniądze czy nastrój, ze zdań napisanych zawczasu dla każdej roli.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Energia dnia</b> bierze się z&nbsp;jego zwierzęcia: to etap życia (십이운성), w&nbsp;którym stoi tam twój mistrz dnia, jeden z&nbsp;dwunastu, od ziarna przez pełnię sił do spoczynku. Razem z&nbsp;dziesięcioma tematami daje to sześćdziesiąt różnych dni. Druga linijka mówi, czy żywioł dnia to jeden z&nbsp;tych, na których twój wykres się opiera, czy taki, którego ma już pod dostatkiem.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Godziny i&nbsp;miesiące roku</b> mają własne filary. Born Eight ocenia je tą samą regułą co dekady, a&nbsp;najwyżej ocenioną z&nbsp;dwunastu godzin dnia nazywa twoją najlepszą. To nasze własne użycie reguły dekad, a&nbsp;nie tabela ze starych ksiąg: traktuj to jako podpowiedź, nie grafik.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Rok zaczyna się z&nbsp;Początkiem Wiosny</b> (입춘, około 4&nbsp;lutego), a&nbsp;nie 1&nbsp;stycznia, więc aplikacja odlicza dni do tej daty i&nbsp;od niej czyta nowy rok.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="match">
+        <h2 id="match" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">6</span>Dwie osoby <span lang="ko" class="font-hanja text-base font-medium text-ink-2">궁합</span></h2>
+        <p class="m-0 text-[15px] text-ink-2">Wynik dopasowania, bez tajemnic.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Gwiazdy partnera:</b> rola, jaką każdy mistrz dnia pełni dla drugiego. Gwiazdą partnera jest dla kobiety gwiazda władzy, a&nbsp;dla mężczyzny gwiazda bogactwa.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Powiązania między wykresami:</b> każda więź i&nbsp;każde zderzenie między ośmioma filarami, ważone według znaczenia: filar dnia z&nbsp;filarem dnia ×2, zwierzęta roku ×1,5, wszystko, co dotyka filaru dnia, ×1, reszta ×0,5.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Dary:</b> żywioł, którego jeden wykres nie ma wcale, a&nbsp;drugi ma co najmniej dwa razy, oraz mistrz dnia, którego żywioł służy drugiej osobie.</span></li>
+          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Wynik</b> zaczyna się od 50, dodaje te składniki i&nbsp;zostaje utrzymany między 5 a&nbsp;97, a&nbsp;potem dostaje nazwę: od „Burzliwe” do „Wzorcowe”.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="data">
+        <h2 id="data" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">7</span>Gdzie trafiają twoje dane <span lang="ko" class="font-hanja text-base font-medium text-ink-2">개인정보</span></h2>
+        <p class="m-0 text-[17px] leading-relaxed">Nigdzie. Wszystko jest liczone na twoim telefonie albo w&nbsp;przeglądarce i&nbsp;nic nie jest wysyłane na serwer: kroje pisma i&nbsp;lista 34&nbsp;000 miejsc urodzenia są dołączone do aplikacji. Miejscowość zbyt małą dla tej listy znajdziesz na mapie, której obrazy ładują się z&nbsp;OpenFreeMap; twoje dane nigdy nie idą razem z&nbsp;nimi. To, co wpisujesz, zostaje na twoim urządzeniu, tak samo jak dni ze stemplem i&nbsp;zdania, które przy nich zapisujesz; „Zacznij od nowa” w&nbsp;Ustawieniach usuwa to wszystko. Plik kopii zapasowej albo link, który przenosi twój zapis na inne urządzenie, powstaje na twoim urządzeniu i&nbsp;trafia tylko tam, dokąd go wyślesz. Jedna rzecz może być przechowywana gdzie indziej, i&nbsp;to tylko wtedy, gdy włączysz codzienny odczyt na stronie: adres push, który podaje twoja przeglądarka, razem z&nbsp;twoją godziną, strefą czasową i&nbsp;językiem. Szczegóły znajdziesz na stronie <a href="privacy.html#daily" class="text-ink underline decoration-1 underline-offset-4">Prywatność</a>.</p>
+        <p class="m-0 text-[17px] leading-relaxed">To jest dla zabawy i&nbsp;nie udaje niczego więcej.</p>
+      </section>
+
+      <hr class="m-0 border-0 border-t border-hairline" />
+
+      <section class="flex flex-col items-start gap-4" aria-labelledby="yours">
+        <h2 id="yours" class="m-0 font-display text-[28px] leading-tight font-medium">Zobacz to na swoim wykresie</h2>
+        <p class="m-0 text-[17px] leading-relaxed">Wystarczy minuta: dzień urodzenia, godzina, jeśli ją znasz, i&nbsp;miasto.</p>
+        <a href="app/" class="inline-flex min-h-13 items-center justify-center rounded-md bg-ink px-6 text-base font-semibold text-paper no-underline active:bg-ink/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-seal">Przeczytaj mój wykres</a>
+      </section>
+    </main>
+
+    <footer class="mx-auto flex max-w-2xl flex-col gap-2 px-6 pb-[calc(var(--inset-bottom)+2.5rem)] text-[13px] leading-normal text-ink-2">
+      <nav aria-label="Strony Born Eight" class="flex flex-wrap gap-x-4 gap-y-1">
+        <a href="app/" class="text-ink underline decoration-1 underline-offset-4">Aplikacja</a>
+        <a href="what-is-saju.pl.html" class="text-ink underline decoration-1 underline-offset-4">Czym jest Saju?</a>
+      </nav>
+      <nav data-langs aria-label="Inne języki" class="flex flex-wrap gap-x-4">
+        <a href="how-it-works.html" hreflang="en" lang="en" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">English</a>
+        <a href="how-it-works.ko.html" hreflang="ko" lang="ko" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">한국어</a>
+        <a href="how-it-works.ja.html" hreflang="ja" lang="ja" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">日本語</a>
+      </nav>
+      <p class="m-0">Miejsca: GeoNames, CC BY 4.0. Mapa: OpenFreeMap, © OpenMapTiles, © współtwórcy OpenStreetMap. Kroje pisma: Hahmlet, Hanken Grotesk i&nbsp;Noto Serif KR, SIL Open Font License.</p>
+    </footer>
+  </body>
+</html>
