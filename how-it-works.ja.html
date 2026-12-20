@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <script>try{var a=JSON.parse(localStorage.getItem("saju-settings")).state.appearance;if(a==="light"||a==="dark")document.documentElement.dataset.theme=a}catch(e){}</script>
+    <script>try{var a=JSON.parse(localStorage.getItem("saju-settings")).state.appearance;if(a==="light"||a==="dark")document.documentElement.dataset.theme=a}catch(e){};try{var f={"small":0.9,"default":1,"large":1.15,"larger":1.3,"largest":1.5},s=JSON.parse(localStorage.getItem("saju-settings")).state.textSize;if(Object.prototype.hasOwnProperty.call(f,s))document.documentElement.style.setProperty("--type-own",f[s])}catch(e){}</script>
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -22,9 +22,9 @@
     <link rel="alternate" hreflang="ja" href="https://borneight.com/how-it-works.ja.html" />
     <link rel="alternate" hreflang="pl" href="https://borneight.com/how-it-works.pl.html" />
     <link rel="alternate" hreflang="x-default" href="https://borneight.com/how-it-works.html" />
-    <script type="module" crossorigin src="/assets/index-BbnPVO87.js"></script>
-    <script type="module" crossorigin src="/assets/article-Ddg-9w2X.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-D8dwX3dL.css">
+    <script type="module" crossorigin src="/assets/index-BOBKi7ca.js"></script>
+    <script type="module" crossorigin src="/assets/article-D3mQxCJM.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BVwdSkAg.css">
   </head>
   <body>
     <div aria-hidden="true" class="pointer-events-none fixed inset-x-0 top-0 z-50 bg-paper" style="height: max(4px, var(--inset-top))">
@@ -32,103 +32,103 @@
     </div>
 
     <header class="mx-auto flex max-w-2xl items-center justify-between gap-4 px-6 pt-[calc(var(--inset-top)+1.75rem)]">
-      <a href="./" class="inline-flex items-center gap-2.5 rounded-md text-ink no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-seal">
+      <a href="./" class="inline-flex items-center gap-2.5 rounded-control text-ink no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-seal">
         <img src="/icon.svg" alt="" aria-hidden="true" width="40" height="40" class="shrink-0" />
-        <span class="font-display text-xl font-semibold tracking-tight">Born Eight</span>
+        <span class="font-display text-title-sm font-semibold tracking-tight">Born Eight</span>
       </a>
-      <a href="app/" class="inline-flex min-h-11 items-center gap-1 rounded-md px-2 text-[15px] font-semibold text-ink underline decoration-1 underline-offset-4 focus-visible:outline-2 focus-visible:outline-seal">アプリを開く</a>
+      <a href="app/" class="inline-flex min-h-11 items-center gap-1 rounded-control px-2 text-small font-semibold text-ink underline decoration-1 underline-offset-4 focus-visible:outline-2 focus-visible:outline-seal">アプリを開く</a>
     </header>
 
     <main class="mx-auto flex max-w-2xl flex-col gap-14 px-6 pt-12 pb-16">
       <div class="relative flex flex-col gap-4 pr-8">
-        <p class="m-0 text-xs font-semibold tracking-[0.12em] text-ink-2 uppercase">計算のしくみ</p>
-        <h1 class="m-0 font-display text-[40px] leading-[1.05] font-medium tracking-tight sm:text-[52px]">命式の計算方法</h1>
-        <p class="m-0 max-w-[34rem] text-[19px] leading-normal text-ink-2">本物の天文計算と古典のルール、そして中身を隠さない点数。すべて端末の中で計算します。</p>
-        <span aria-hidden="true" lang="ko" class="pointer-events-none absolute top-1 right-0 font-hanja text-xs leading-none font-medium tracking-[0.2em] text-ink-2 [writing-mode:vertical-rl]">계산하는 방법</span>
+        <p class="m-0 text-label font-semibold text-ink-2">計算のしくみ</p>
+        <h1 class="m-0 font-display text-display-sm leading-[1.05] font-medium tracking-tight">命式の計算方法</h1>
+        <p class="m-0 max-w-[34rem] text-title-sm leading-normal text-ink-2">本物の天文計算と古典のルール、そして中身を隠さない点数。すべて端末の中で計算します。</p>
+        <span aria-hidden="true" lang="ko" class="pointer-events-none absolute top-1 right-0 font-hanja text-label leading-none font-medium tracking-[0.2em] text-ink-2 [writing-mode:vertical-rl]">계산하는 방법</span>
       </div>
 
       <section class="flex flex-col gap-4" aria-labelledby="moment">
-        <h2 id="moment" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">1</span>生まれた瞬間 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">절기</span></h2>
-        <p class="m-0 text-[15px] text-ink-2">年と月は、太陽の位置で決まります。</p>
+        <h2 id="moment" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">1</span>生まれた瞬間 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">절기</span></h2>
+        <p class="m-0 text-small text-ink-2">年と月は、太陽の位置で決まります。</p>
         <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">太陽の位置は、生まれた瞬間に合わせて計算します。</b>VSOP87の簡略版（ミーウスの<em>Astronomical Algorithms</em>にある標準的な方法）に、章動、光行差、ΔTを加えています。そのため節気の時刻は、暦に載っている時刻とおよそ1分以内で一致します。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">年は立春（입춘）で替わります。</b>太陽が黄経315°に達するときで、ふつうは2月3日か4日です。それより前に生まれた人は、前の年の生まれになります。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">月は、十二の節気で切り替わります。</b>太陽が30°進むごとにひとつで、暦の月とは違います。月の天干は、五虎遁で年の天干から決まります。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">太陽の位置は、生まれた瞬間に合わせて計算します。</b>VSOP87の簡略版（ミーウスの<em>Astronomical Algorithms</em>にある標準的な方法）に、章動、光行差、ΔTを加えています。そのため節気の時刻は、暦に載っている時刻とおよそ1分以内で一致します。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">年は立春（입춘）で替わります。</b>太陽が黄経315°に達するときで、ふつうは2月3日か4日です。それより前に生まれた人は、前の年の生まれになります。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">月は、十二の節気で切り替わります。</b>太陽が30°進むごとにひとつで、暦の月とは違います。月の天干は、五虎遁で年の天干から決まります。</span></li>
         </ul>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="solar">
-        <h2 id="solar" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">2</span>真太陽時 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">진태양시</span></h2>
-        <p class="m-0 text-[15px] text-ink-2">日と時を読む前に、時計の時刻を補正します。</p>
+        <h2 id="solar" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">2</span>真太陽時 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">진태양시</span></h2>
+        <p class="m-0 text-small text-ink-2">日と時を読む前に、時計の時刻を補正します。</p>
         <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">出生地の経度</b>によって、標準時の基準になる経線から1度離れるごとに、時計を4分ずつずらします。ソウルは、韓国の時計の時刻よりおよそ32分遅れています。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">均時差</b>として、季節による太陽のずれ（前後に最大およそ16分）を、同じ太陽の位置から加えます。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">タイムゾーンとサマータイム</b>は、端末にあるタイムゾーンのデータベースから、過去のルールも含めて取ります。1955年のソウル生まれも、夏のワルシャワ生まれも、当時の時差で計算します。時計が飛ばした時刻は切り替え直前の時差で読み（02:30はサマータイムの03:30になります）、2回あった時刻は1回目として扱います。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">日付は、太陽の時刻の真夜中で変わります。</b>23:00–00:59が子の刻です。補正せずに読む人のために、出生地を入れる画面のオプションで、時計の時刻をそのまま使うこともできます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">出生地の経度</b>によって、標準時の基準になる経線から1度離れるごとに、時計を4分ずつずらします。ソウルは、韓国の時計の時刻よりおよそ32分遅れています。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">均時差</b>として、季節による太陽のずれ（前後に最大およそ16分）を、同じ太陽の位置から加えます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">タイムゾーンとサマータイム</b>は、端末にあるタイムゾーンのデータベースから、過去のルールも含めて取ります。1955年のソウル生まれも、夏のワルシャワ生まれも、当時の時差で計算します。時計が飛ばした時刻は切り替え直前の時差で読み（02:30はサマータイムの03:30になります）、2回あった時刻は1回目として扱います。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">日付は、太陽の時刻の真夜中で変わります。</b>23:00–00:59が子の刻です。補正せずに読む人のために、出生地を入れる画面のオプションで、時計の時刻をそのまま使うこともできます。</span></li>
         </ul>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="table">
-        <h2 id="table" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">3</span>柱と、柱に乗るもの <span lang="ko" class="font-hanja text-base font-medium text-ink-2">십성 · 십이운성</span></h2>
-        <p class="m-0 text-[15px] text-ink-2">解釈の前に、古典どおりの表を作ります。</p>
+        <h2 id="table" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">3</span>柱と、柱に乗るもの <span lang="ko" class="font-hanja text-body font-medium text-ink-2">십성 · 십이운성</span></h2>
+        <p class="m-0 text-small text-ink-2">解釈の前に、古典どおりの表を作ります。</p>
         <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">日柱</b>は、ユリウス通日を基準にした60日の周期から求めます（1949年10月1日が<span lang="ja">甲子</span>の日）。時柱は2時間ごとの地支と、天干を決める五鼠遁を使います。23:00から真夜中までの子の刻はもう翌日の周期に入っているので、時柱の天干は翌日に合わせ、日柱は日付どおりのままにします。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">通変星</b>は、それぞれの天干と、それぞれの地支の蔵干の本気を、五行と陰陽で日干と比べて決めます。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">十二運星</b>は、日干を地支に沿ってめぐらせて求めます。陽干は<span lang="ja">長生</span>の地支から順に、陰干は逆に進みます。<b class="font-semibold">蔵干</b>は古典どおり余気・中気・正気の順に並べ、それぞれに通変星と、日支での十二運星を添えます。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">柱どうしの関係</b>も見ます。天干では<span lang="ja">干合</span>と<span lang="ja">冲</span>、地支では<span lang="ja">支合</span>、<span lang="ja">三合</span>（<span lang="ja">半会</span>は中央の動物を含むときだけ）、冲、<span lang="ja">刑</span>、<span lang="ja">破</span>、<span lang="ja">害</span>、わだかまり（<span lang="ja">怨嗔</span>）、第六感（<span lang="ja">鬼門</span>）。韓国の万年暦アプリで出したふたつの命式と照らし合わせて確かめています。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">特別な星</b>（神殺）は、一般的な表で求めます。桃花、駅馬、華蓋は生まれた年と日の動物から、天乙貴人、羊刃、文昌貴人は日干から、月徳貴人と天徳貴人は月から。日柱が属する旬の空亡も出します。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">日柱</b>は、ユリウス通日を基準にした60日の周期から求めます（1949年10月1日が<span lang="ja">甲子</span>の日）。時柱は2時間ごとの地支と、天干を決める五鼠遁を使います。23:00から真夜中までの子の刻はもう翌日の周期に入っているので、時柱の天干は翌日に合わせ、日柱は日付どおりのままにします。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">通変星</b>は、それぞれの天干と、それぞれの地支の蔵干の本気を、五行と陰陽で日干と比べて決めます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">十二運星</b>は、日干を地支に沿ってめぐらせて求めます。陽干は<span lang="ja">長生</span>の地支から順に、陰干は逆に進みます。<b class="font-semibold">蔵干</b>は古典どおり余気・中気・正気の順に並べ、それぞれに通変星と、日支での十二運星を添えます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">柱どうしの関係</b>も見ます。天干では<span lang="ja">干合</span>と<span lang="ja">冲</span>、地支では<span lang="ja">支合</span>、<span lang="ja">三合</span>（<span lang="ja">半会</span>は中央の動物を含むときだけ）、冲、<span lang="ja">刑</span>、<span lang="ja">破</span>、<span lang="ja">害</span>、わだかまり（<span lang="ja">怨嗔</span>）、第六感（<span lang="ja">鬼門</span>）。韓国の万年暦アプリで出したふたつの命式と照らし合わせて確かめています。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">特別な星</b>（神殺）は、一般的な表で求めます。桃花、駅馬、華蓋は生まれた年と日の動物から、天乙貴人、羊刃、文昌貴人は日干から、月徳貴人と天徳貴人は月から。日柱が属する旬の空亡も出します。</span></li>
         </ul>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="strength">
-        <h2 id="strength" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">4</span>五行と身強・身弱 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">오행 · 신강</span></h2>
-        <p class="m-0 text-[15px] text-ink-2">まず数を数え、それから重みをつけて点数にします。</p>
+        <h2 id="strength" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">4</span>五行と身強・身弱 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">오행 · 신강</span></h2>
+        <p class="m-0 text-small text-ink-2">まず数を数え、それから重みをつけて点数にします。</p>
         <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">五行のバランス</b>は、目に見える八つの文字を、天干も地支も同じように数えます。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">身強・身弱</b>は100点満点の点数です。月柱の動物が40、日柱の動物が15、ほかの天干が10ずつ、ほかの動物が7.5ずつ。日干と同じ五行は満点で、日干を生む五行は85%で数えます。55以上が身強、40以下が身弱、そのあいだが中和です。助けになる五行は、ここから決まります。身強なら力を流す五行、身弱なら支える五行。中和の命式も50を境にわずかにどちらかへ傾いているので、傾きと反対の側からそっと整えます。命式にない五行があるかどうかは、ここには関係しません。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">五行のバランス</b>は、目に見える八つの文字を、天干も地支も同じように数えます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">身強・身弱</b>は100点満点の点数です。月柱の動物が40、日柱の動物が15、ほかの天干が10ずつ、ほかの動物が7.5ずつ。日干と同じ五行は満点で、日干を生む五行は85%で数えます。55以上が身強、40以下が身弱、そのあいだが中和です。助けになる五行は、ここから決まります。身強なら力を流す五行、身弱なら支える五行。中和の命式も50を境にわずかにどちらかへ傾いているので、傾きと反対の側からそっと整えます。命式にない五行があるかどうかは、ここには関係しません。</span></li>
         </ul>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="timing">
-        <h2 id="timing" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">5</span>運勢の流れ <span lang="ko" class="font-hanja text-base font-medium text-ink-2">대운 · 세운 · 일진</span></h2>
-        <p class="m-0 text-[15px] text-ink-2">大運と運気の波、そして年・月・日。</p>
+        <h2 id="timing" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">5</span>運勢の流れ <span lang="ko" class="font-hanja text-body font-medium text-ink-2">대운 · 세운 · 일진</span></h2>
+        <p class="m-0 text-small text-ink-2">大運と運気の波、そして年・月・日。</p>
         <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">大運</b>は、陽の年に生まれた男性と陰の年に生まれた女性なら順に、それ以外なら逆に進みます。最初の大運が始まる年齢は、いちばん近い節気までの日数を両端を含めて数え、3で割り、余りが2なら切り上げて出します。これで韓国の万年暦アプリと同じ年齢になります。両端の日付は、日柱と同じ時計で決めます。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">大運ごとの運気の波</b>は、50点を基準に大運ごとの点数を出します。その大運の五行が日干に合うかどうかで上下し、通変星の性格で少し、その動物と日柱の動物との相性で少し動きます。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">年・月・日</b>も同じように読みます。天干の通変星がテーマになり、その動物を生まれた年と日の動物と照らして、冲、合（支合か、中央の動物を含む三合の組み合わせ）、星のめぐる年を見ます。ふだんの過ごし方（勉強中、働いている、家で家族と、ひと休み中）を選ぶと、その日の通変星を、勉強やお金、気分など、そこで大切な三つのテーマでも読みます。文章は通変星ごとに前もって書いたものです。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">その日の勢い</b>は、その日の動物から決まります。日干がその動物の上でどの十二運星にあたるか、芽生えから最盛期、そして休息までの十二の段階のどれかです。十のテーマと組み合わせて、60通りの日になります。二行目では、その日の五行が、命式が頼りにしている五行か、すでにたっぷりある五行かを伝えます。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">刻と、1年の各月</b>にも、それぞれ柱があります。Born Eightは大運と同じ基準で点をつけ、その日の12の刻でいちばん高いものを「今日いちばんよい時間」とします。これは大運の基準を独自に応用したもので、古典にある表ではありません。予定表ではなく、ちょっとした後押しとして見てください。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">年は立春で替わります</b>（입춘、2月4日ごろ）。1月1日ではありません。そのためアプリは立春までをカウントダウンし、その日から新しい1年を読みます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">大運</b>は、陽の年に生まれた男性と陰の年に生まれた女性なら順に、それ以外なら逆に進みます。最初の大運が始まる年齢は、いちばん近い節気までの日数を両端を含めて数え、3で割り、余りが2なら切り上げて出します。これで韓国の万年暦アプリと同じ年齢になります。両端の日付は、日柱と同じ時計で決めます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">大運ごとの運気の波</b>は、50点を基準に大運ごとの点数を出します。その大運の五行が日干に合うかどうかで上下し、通変星の性格で少し、その動物と日柱の動物との相性で少し動きます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">年・月・日</b>も同じように読みます。天干の通変星がテーマになり、その動物を生まれた年と日の動物と照らして、冲、合（支合か、中央の動物を含む三合の組み合わせ）、星のめぐる年を見ます。ふだんの過ごし方（勉強中、働いている、家で家族と、ひと休み中）を選ぶと、その日の通変星を、勉強やお金、気分など、そこで大切な三つのテーマでも読みます。文章は通変星ごとに前もって書いたものです。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">その日の勢い</b>は、その日の動物から決まります。日干がその動物の上でどの十二運星にあたるか、芽生えから最盛期、そして休息までの十二の段階のどれかです。十のテーマと組み合わせて、60通りの日になります。二行目では、その日の五行が、命式が頼りにしている五行か、すでにたっぷりある五行かを伝えます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">刻と、1年の各月</b>にも、それぞれ柱があります。Born Eightは大運と同じ基準で点をつけ、その日の12の刻でいちばん高いものを「今日いちばんよい時間」とします。これは大運の基準を独自に応用したもので、古典にある表ではありません。予定表ではなく、ちょっとした後押しとして見てください。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">年は立春で替わります</b>（입춘、2月4日ごろ）。1月1日ではありません。そのためアプリは立春までをカウントダウンし、その日から新しい1年を読みます。</span></li>
         </ul>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="match">
-        <h2 id="match" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">6</span>ふたりの相性 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">궁합</span></h2>
-        <p class="m-0 text-[15px] text-ink-2">相性スコアの中身を、包み隠さず。</p>
+        <h2 id="match" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">6</span>ふたりの相性 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">궁합</span></h2>
+        <p class="m-0 text-small text-ink-2">相性スコアの中身を、包み隠さず。</p>
         <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">配偶者の星：</b>それぞれの日干が、相手にとってどの通変星にあたるか。女性は官星、男性は財星が配偶者の星です。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">命式どうしの関係：</b>ふたりの八本の柱のあいだにある合と冲をすべて、大切さで重みをつけて数えます。日柱と日柱は×2、生まれ年の動物どうしは×1.5、どちらかの日柱が関わるものは×1、それ以外は×0.5。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">贈りもの：</b>片方の命式にない五行を、もう片方が2つ以上持っていること。そして、日干の五行が相手の助けになること。</span></li>
-          <li class="flex gap-3 text-[17px] leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">相性スコア</b>は50点から始まり、これらを足して5〜97点の範囲に収め、「ドタバタ」から「お似合い」までの名前をつけます。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">配偶者の星：</b>それぞれの日干が、相手にとってどの通変星にあたるか。女性は官星、男性は財星が配偶者の星です。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">命式どうしの関係：</b>ふたりの八本の柱のあいだにある合と冲をすべて、大切さで重みをつけて数えます。日柱と日柱は×2、生まれ年の動物どうしは×1.5、どちらかの日柱が関わるものは×1、それ以外は×0.5。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">贈りもの：</b>片方の命式にない五行を、もう片方が2つ以上持っていること。そして、日干の五行が相手の助けになること。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">相性スコア</b>は50点から始まり、これらを足して5〜97点の範囲に収め、「ドタバタ」から「お似合い」までの名前をつけます。</span></li>
         </ul>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="data">
-        <h2 id="data" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">7</span>入力した情報のゆくえ <span lang="ko" class="font-hanja text-base font-medium text-ink-2">개인정보</span></h2>
-        <p class="m-0 text-[17px] leading-relaxed">どこにも行きません。計算はすべてスマートフォンかブラウザの中で行い、サーバーには何も送りません。フォントと34,000か所の出生地のリストは、アプリに入っています。リストにない小さな町は地図で探せます。地図の画像はOpenFreeMapから読み込みますが、入力した内容が一緒に送られることはありません。入力した内容も、スタンプを押した日やそこに書いたひとことも、端末の中にだけ残ります。設定の「最初からやり直す」で、すべて削除できます。バックアップファイルや、記録を別の端末に移すリンクも端末の中で作られ、自分で送った先にしか届きません。ほかの場所に保存されるものが、ひとつだけあります。ウェブサイトで毎日の運勢をオンにしたときに限り、ブラウザが通知用に発行するアドレスを、通知の時間、タイムゾーン、言語と一緒に保存します。くわしくは<a href="privacy.ja.html#daily" class="text-ink underline decoration-1 underline-offset-4">プライバシーポリシー</a>をご覧ください。</p>
-        <p class="m-0 text-[17px] leading-relaxed">あくまで楽しむためのもので、そのことは正直にお伝えします。</p>
+        <h2 id="data" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">7</span>入力した情報のゆくえ <span lang="ko" class="font-hanja text-body font-medium text-ink-2">개인정보</span></h2>
+        <p class="m-0 text-body leading-relaxed">どこにも行きません。計算はすべてスマートフォンかブラウザの中で行い、サーバーには何も送りません。フォントと34,000か所の出生地のリストは、アプリに入っています。リストにない小さな町は地図で探せます。地図の画像はOpenFreeMapから読み込みますが、入力した内容が一緒に送られることはありません。入力した内容も、スタンプを押した日やそこに書いたひとことも、端末の中にだけ残ります。設定の「最初からやり直す」で、すべて削除できます。バックアップファイルや、記録を別の端末に移すリンクも端末の中で作られ、自分で送った先にしか届きません。ほかの場所に保存されるものが、ひとつだけあります。ウェブサイトで毎日の運勢をオンにしたときに限り、ブラウザが通知用に発行するアドレスを、通知の時間、タイムゾーン、言語と一緒に保存します。くわしくは<a href="privacy.ja.html#daily" class="text-ink underline decoration-1 underline-offset-4">プライバシーポリシー</a>をご覧ください。</p>
+        <p class="m-0 text-body leading-relaxed">あくまで楽しむためのもので、そのことは正直にお伝えします。</p>
       </section>
 
       <hr class="m-0 border-0 border-t border-hairline" />
 
       <section class="flex flex-col items-start gap-4" aria-labelledby="yours">
-        <h2 id="yours" class="m-0 font-display text-[28px] leading-tight font-medium">自分の命式で確かめる</h2>
-        <p class="m-0 text-[17px] leading-relaxed">1分あれば十分です。生年月日と、わかれば生まれた時間、そして生まれた都市を入れるだけ。</p>
-        <a href="app/" class="inline-flex min-h-13 items-center justify-center rounded-md bg-ink px-6 text-base font-semibold text-paper no-underline active:bg-ink/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-seal">わたしの命式を見る</a>
+        <h2 id="yours" class="m-0 font-display text-headline-sm leading-tight font-medium">自分の命式で確かめる</h2>
+        <p class="m-0 text-body leading-relaxed">1分あれば十分です。生年月日と、わかれば生まれた時間、そして生まれた都市を入れるだけ。</p>
+        <a href="app/" class="inline-flex min-h-13 items-center justify-center rounded-control bg-action px-6 text-body font-semibold text-on-deep no-underline active:bg-action/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-seal">わたしの命式を見る</a>
       </section>
     </main>
 
-    <footer class="mx-auto flex max-w-2xl flex-col gap-2 px-6 pb-[calc(var(--inset-bottom)+2.5rem)] text-[13px] leading-normal text-ink-2">
+    <footer class="mx-auto flex max-w-2xl flex-col gap-2 px-6 pb-[calc(var(--inset-bottom)+2.5rem)] text-note leading-normal text-ink-2">
       <nav aria-label="Born Eightのページ" class="flex flex-wrap gap-x-4 gap-y-1">
         <a href="app/" class="text-ink underline decoration-1 underline-offset-4">アプリ</a>
         <a href="what-is-saju.ja.html" class="text-ink underline decoration-1 underline-offset-4">四柱推命とは？</a>

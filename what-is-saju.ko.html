@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko">
   <head>
-    <script>try{var a=JSON.parse(localStorage.getItem("saju-settings")).state.appearance;if(a==="light"||a==="dark")document.documentElement.dataset.theme=a}catch(e){}</script>
+    <script>try{var a=JSON.parse(localStorage.getItem("saju-settings")).state.appearance;if(a==="light"||a==="dark")document.documentElement.dataset.theme=a}catch(e){};try{var f={"small":0.9,"default":1,"large":1.15,"larger":1.3,"largest":1.5},s=JSON.parse(localStorage.getItem("saju-settings")).state.textSize;if(Object.prototype.hasOwnProperty.call(f,s))document.documentElement.style.setProperty("--type-own",f[s])}catch(e){}</script>
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -22,9 +22,9 @@
     <link rel="alternate" hreflang="ja" href="https://borneight.com/what-is-saju.ja.html" />
     <link rel="alternate" hreflang="pl" href="https://borneight.com/what-is-saju.pl.html" />
     <link rel="alternate" hreflang="x-default" href="https://borneight.com/what-is-saju.html" />
-    <script type="module" crossorigin src="/assets/index-BbnPVO87.js"></script>
-    <script type="module" crossorigin src="/assets/article-Ddg-9w2X.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-D8dwX3dL.css">
+    <script type="module" crossorigin src="/assets/index-BOBKi7ca.js"></script>
+    <script type="module" crossorigin src="/assets/article-D3mQxCJM.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BVwdSkAg.css">
   </head>
   <body>
     <div aria-hidden="true" class="pointer-events-none fixed inset-x-0 top-0 z-50 bg-paper" style="height: max(4px, var(--inset-top))">
@@ -32,113 +32,113 @@
     </div>
 
     <header class="mx-auto flex max-w-2xl items-center justify-between gap-4 px-6 pt-[calc(var(--inset-top)+1.75rem)]">
-      <a href="./" class="inline-flex items-center gap-2.5 rounded-md text-ink no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-seal">
+      <a href="./" class="inline-flex items-center gap-2.5 rounded-control text-ink no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-seal">
         <img src="/icon.svg" alt="" aria-hidden="true" width="40" height="40" class="shrink-0" />
-        <span class="font-display text-xl font-semibold tracking-tight">Born Eight</span>
+        <span class="font-display text-title-sm font-semibold tracking-tight">Born Eight</span>
       </a>
-      <a href="app/" class="inline-flex min-h-11 items-center gap-1 rounded-md px-2 text-[15px] font-semibold text-ink underline decoration-1 underline-offset-4 focus-visible:outline-2 focus-visible:outline-seal">Born Eight 열기</a>
+      <a href="app/" class="inline-flex min-h-11 items-center gap-1 rounded-control px-2 text-small font-semibold text-ink underline decoration-1 underline-offset-4 focus-visible:outline-2 focus-visible:outline-seal">Born Eight 열기</a>
     </header>
 
     <main class="mx-auto flex max-w-2xl flex-col gap-14 px-6 pt-12 pb-16">
       <div class="relative flex flex-col gap-4 pr-8">
-        <p class="m-0 text-xs font-semibold tracking-[0.12em] text-ink-2 uppercase">어려운 용어 없이</p>
-        <h1 class="m-0 font-display text-[40px] leading-[1.05] font-medium tracking-tight sm:text-[52px]">사주 쉽게 알기</h1>
-        <p class="m-0 max-w-[34rem] text-[19px] leading-normal text-ink-2">긴 설명 없이 사주의 짜임만 쉽게 정리했어요. 10분이면 앱에서 보는 내 사주가 한눈에 들어와요.</p>
-        <span aria-hidden="true" lang="ko" class="pointer-events-none absolute top-1 right-0 font-hanja text-xs leading-none font-medium tracking-[0.2em] text-ink-2 [writing-mode:vertical-rl]">사주란 무엇인가</span>
+        <p class="m-0 text-label font-semibold text-ink-2">어려운 용어 없이</p>
+        <h1 class="m-0 font-display text-display-sm leading-[1.05] font-medium tracking-tight">사주 쉽게 알기</h1>
+        <p class="m-0 max-w-[34rem] text-title-sm leading-normal text-ink-2">긴 설명 없이 사주의 짜임만 쉽게 정리했어요. 10분이면 앱에서 보는 내 사주가 한눈에 들어와요.</p>
+        <span aria-hidden="true" lang="ko" class="pointer-events-none absolute top-1 right-0 font-hanja text-label leading-none font-medium tracking-[0.2em] text-ink-2 [writing-mode:vertical-rl]">사주란 무엇인가</span>
       </div>
 
       <section class="flex flex-col gap-4" aria-labelledby="breath">
-        <h2 id="breath" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">1</span>한마디로 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">사주 · 四柱</span></h2>
-        <p class="m-0 text-[17px] leading-relaxed"><b class="font-semibold">사주</b>는 ‘네 기둥’이라는 뜻이에요. 태어난 순간으로 사람을 봐요. 태어난 해, 달, 날, 시가 두 글자씩 기둥 하나가 되고, 모두 여덟 글자가 돼요. 그래서 사주팔자라고 하죠. 이 여덟 글자를 함께 보면 타고난 성격과 곁에 있는 사람들, 운의 흐름이 보여요.</p>
-        <p class="m-0 text-[17px] leading-relaxed">뿌리는 중국의 팔자(八字)이고, 결혼이나 이직을 앞두고, 때로는 그냥 궁금해서 한 번쯤 보게 되는 그 사주예요. 천 년을 이어 온 풀이법이지만 과학은 아니에요. 이미 어렴풋이 알던 나를 말로 꺼내 보는 방법에 가까워요.</p>
+        <h2 id="breath" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">1</span>한마디로 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">사주 · 四柱</span></h2>
+        <p class="m-0 text-body leading-relaxed"><b class="font-semibold">사주</b>는 ‘네 기둥’이라는 뜻이에요. 태어난 순간으로 사람을 봐요. 태어난 해, 달, 날, 시가 두 글자씩 기둥 하나가 되고, 모두 여덟 글자가 돼요. 그래서 사주팔자라고 하죠. 이 여덟 글자를 함께 보면 타고난 성격과 곁에 있는 사람들, 운의 흐름이 보여요.</p>
+        <p class="m-0 text-body leading-relaxed">뿌리는 중국의 팔자(八字)이고, 결혼이나 이직을 앞두고, 때로는 그냥 궁금해서 한 번쯤 보게 되는 그 사주예요. 천 년을 이어 온 풀이법이지만 과학은 아니에요. 이미 어렴풋이 알던 나를 말로 꺼내 보는 방법에 가까워요.</p>
       </section>
 
       <section class="flex flex-col gap-5" aria-labelledby="wheels">
         <div class="flex flex-col gap-3">
-          <h2 id="wheels" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">2</span>천간과 지지 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">天干 · 地支</span></h2>
-          <p class="m-0 text-[17px] leading-relaxed">시간은 맞물려 도는 두 바퀴로 세요. <b class="font-semibold">천간</b>은 열 개로, 저마다 오행 하나와 양 또는 음을 지녀요. <b class="font-semibold">지지</b>는 열두 개로, ‘무슨 띠예요?’ 할 때의 그 열두 동물이에요. 둘이 함께 돌면 60개의 짝, 육십갑자가 생기고, 이것으로 모든 해와 달, 날, 두 시간씩의 시에 이름을 붙여요. 기둥 하나는 위에 천간 하나, 아래에 지지 하나예요.</p>
+          <h2 id="wheels" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">2</span>천간과 지지 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">天干 · 地支</span></h2>
+          <p class="m-0 text-body leading-relaxed">시간은 맞물려 도는 두 바퀴로 세요. <b class="font-semibold">천간</b>은 열 개로, 저마다 오행 하나와 양 또는 음을 지녀요. <b class="font-semibold">지지</b>는 열두 개로, ‘무슨 띠예요?’ 할 때의 그 열두 동물이에요. 둘이 함께 돌면 60개의 짝, 육십갑자가 생기고, 이것으로 모든 해와 달, 날, 두 시간씩의 시에 이름을 붙여요. 기둥 하나는 위에 천간 하나, 아래에 지지 하나예요.</p>
         </div>
 
         <figure class="m-0 flex flex-col gap-3">
-          <figcaption class="text-xs font-semibold tracking-[0.12em] text-ink-2 uppercase">오행과 음양으로 나눈 천간 열 개</figcaption>
+          <figcaption class="text-label font-semibold text-ink-2">오행과 음양으로 나눈 천간 열 개</figcaption>
           <!-- On a phone the table turns: the elements become its rows, yang and yin its two columns. -->
           <div class="grid grid-flow-col grid-cols-[auto_minmax(0,1fr)_minmax(0,1fr)] grid-rows-[repeat(6,auto)] items-center gap-x-3 gap-y-4 sm:grid-flow-row sm:grid-cols-[auto_repeat(5,minmax(0,1fr))] sm:grid-rows-none sm:items-start sm:gap-x-2 sm:gap-y-3">
             <span></span>
-            <span class="flex flex-col items-center text-[13px] font-semibold">목<span lang="ko" class="font-hanja font-medium text-ink-2">木</span></span>
-            <span class="flex flex-col items-center text-[13px] font-semibold">화<span lang="ko" class="font-hanja font-medium text-ink-2">火</span></span>
-            <span class="flex flex-col items-center text-[13px] font-semibold">토<span lang="ko" class="font-hanja font-medium text-ink-2">土</span></span>
-            <span class="flex flex-col items-center text-[13px] font-semibold">금<span lang="ko" class="font-hanja font-medium text-ink-2">金</span></span>
-            <span class="flex flex-col items-center text-[13px] font-semibold">수<span lang="ko" class="font-hanja font-medium text-ink-2">水</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">목<span lang="ko" class="font-hanja font-medium text-ink-2">木</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">화<span lang="ko" class="font-hanja font-medium text-ink-2">火</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">토<span lang="ko" class="font-hanja font-medium text-ink-2">土</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">금<span lang="ko" class="font-hanja font-medium text-ink-2">金</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">수<span lang="ko" class="font-hanja font-medium text-ink-2">水</span></span>
 
-            <span class="text-center text-[13px] font-semibold text-ink-2 sm:pt-3.5 sm:pr-1 sm:text-left">양 <span lang="ko" class="font-medium">陽</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-2xl font-black text-on-deep">甲</span><span class="text-[13px] font-semibold">갑</span><span class="text-xs leading-tight text-ink-2">큰 나무</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-2xl font-black text-on-deep">丙</span><span class="text-[13px] font-semibold">병</span><span class="text-xs leading-tight text-ink-2">태양</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-2xl font-black text-on-pale">戊</span><span class="text-[13px] font-semibold">무</span><span class="text-xs leading-tight text-ink-2">큰 산</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-2xl font-black text-on-pale">庚</span><span class="text-[13px] font-semibold">경</span><span class="text-xs leading-tight text-ink-2">바위</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-2xl font-black text-on-deep">壬</span><span class="text-[13px] font-semibold">임</span><span class="text-xs leading-tight text-ink-2">바다</span></span>
+            <span class="text-center text-note font-semibold text-ink-2 sm:pt-3.5 sm:pr-1 sm:text-left">양 <span lang="ko" class="font-medium">陽</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-title font-black text-on-deep">甲</span><span class="text-note font-semibold">갑</span><span class="text-label leading-tight text-ink-2">큰 나무</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-title font-black text-on-deep">丙</span><span class="text-note font-semibold">병</span><span class="text-label leading-tight text-ink-2">태양</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">戊</span><span class="text-note font-semibold">무</span><span class="text-label leading-tight text-ink-2">큰 산</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-title font-black text-on-pale">庚</span><span class="text-note font-semibold">경</span><span class="text-label leading-tight text-ink-2">바위</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-title font-black text-on-deep">壬</span><span class="text-note font-semibold">임</span><span class="text-label leading-tight text-ink-2">바다</span></span>
 
-            <span class="text-center text-[13px] font-semibold text-ink-2 sm:pt-3.5 sm:pr-1 sm:text-left">음 <span lang="ko" class="font-medium">陰</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-2xl font-black text-on-deep">乙</span><span class="text-[13px] font-semibold">을</span><span class="text-xs leading-tight text-ink-2">덩굴</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-2xl font-black text-on-deep">丁</span><span class="text-[13px] font-semibold">정</span><span class="text-xs leading-tight text-ink-2">촛불</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-2xl font-black text-on-pale">己</span><span class="text-[13px] font-semibold">기</span><span class="text-xs leading-tight text-ink-2">텃밭</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-2xl font-black text-on-pale">辛</span><span class="text-[13px] font-semibold">신</span><span class="text-xs leading-tight text-ink-2">보석</span></span>
-            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-2xl font-black text-on-deep">癸</span><span class="text-[13px] font-semibold">계</span><span class="text-xs leading-tight text-ink-2">빗물</span></span>
+            <span class="text-center text-note font-semibold text-ink-2 sm:pt-3.5 sm:pr-1 sm:text-left">음 <span lang="ko" class="font-medium">陰</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-title font-black text-on-deep">乙</span><span class="text-note font-semibold">을</span><span class="text-label leading-tight text-ink-2">덩굴</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-title font-black text-on-deep">丁</span><span class="text-note font-semibold">정</span><span class="text-label leading-tight text-ink-2">촛불</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">己</span><span class="text-note font-semibold">기</span><span class="text-label leading-tight text-ink-2">텃밭</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-title font-black text-on-pale">辛</span><span class="text-note font-semibold">신</span><span class="text-label leading-tight text-ink-2">보석</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-title font-black text-on-deep">癸</span><span class="text-note font-semibold">계</span><span class="text-label leading-tight text-ink-2">빗물</span></span>
           </div>
         </figure>
 
         <figure class="m-0 flex flex-col gap-3">
-          <figcaption class="text-xs font-semibold tracking-[0.12em] text-ink-2 uppercase">지지 열두 개와 그 시간</figcaption>
+          <figcaption class="text-label font-semibold text-ink-2">지지 열두 개와 그 시간</figcaption>
           <ul role="list" class="m-0 grid list-none grid-cols-4 gap-x-2 gap-y-4 p-0 sm:grid-cols-6">
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-2xl font-black text-on-deep">子</span><span class="text-[13px] font-semibold">쥐</span><span class="text-[11px] text-ink-2 tabular-nums">23:00–00:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-2xl font-black text-on-pale">丑</span><span class="text-[13px] font-semibold">소</span><span class="text-[11px] text-ink-2 tabular-nums">01:00–02:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-2xl font-black text-on-deep">寅</span><span class="text-[13px] font-semibold">호랑이</span><span class="text-[11px] text-ink-2 tabular-nums">03:00–04:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-2xl font-black text-on-deep">卯</span><span class="text-[13px] font-semibold">토끼</span><span class="text-[11px] text-ink-2 tabular-nums">05:00–06:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-2xl font-black text-on-pale">辰</span><span class="text-[13px] font-semibold">용</span><span class="text-[11px] text-ink-2 tabular-nums">07:00–08:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-2xl font-black text-on-deep">巳</span><span class="text-[13px] font-semibold">뱀</span><span class="text-[11px] text-ink-2 tabular-nums">09:00–10:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-2xl font-black text-on-deep">午</span><span class="text-[13px] font-semibold">말</span><span class="text-[11px] text-ink-2 tabular-nums">11:00–12:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-2xl font-black text-on-pale">未</span><span class="text-[13px] font-semibold">양</span><span class="text-[11px] text-ink-2 tabular-nums">13:00–14:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-2xl font-black text-on-pale">申</span><span class="text-[13px] font-semibold">원숭이</span><span class="text-[11px] text-ink-2 tabular-nums">15:00–16:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-2xl font-black text-on-pale">酉</span><span class="text-[13px] font-semibold">닭</span><span class="text-[11px] text-ink-2 tabular-nums">17:00–18:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-2xl font-black text-on-pale">戌</span><span class="text-[13px] font-semibold">개</span><span class="text-[11px] text-ink-2 tabular-nums">19:00–20:59</span></li>
-            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-2xl font-black text-on-deep">亥</span><span class="text-[13px] font-semibold">돼지</span><span class="text-[11px] text-ink-2 tabular-nums">21:00–22:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-title font-black text-on-deep">子</span><span class="text-note font-semibold">쥐</span><span class="text-label text-ink-2 tabular-nums">23:00–00:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">丑</span><span class="text-note font-semibold">소</span><span class="text-label text-ink-2 tabular-nums">01:00–02:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-title font-black text-on-deep">寅</span><span class="text-note font-semibold">호랑이</span><span class="text-label text-ink-2 tabular-nums">03:00–04:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-title font-black text-on-deep">卯</span><span class="text-note font-semibold">토끼</span><span class="text-label text-ink-2 tabular-nums">05:00–06:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">辰</span><span class="text-note font-semibold">용</span><span class="text-label text-ink-2 tabular-nums">07:00–08:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-title font-black text-on-deep">巳</span><span class="text-note font-semibold">뱀</span><span class="text-label text-ink-2 tabular-nums">09:00–10:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-title font-black text-on-deep">午</span><span class="text-note font-semibold">말</span><span class="text-label text-ink-2 tabular-nums">11:00–12:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">未</span><span class="text-note font-semibold">양</span><span class="text-label text-ink-2 tabular-nums">13:00–14:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-title font-black text-on-pale">申</span><span class="text-note font-semibold">원숭이</span><span class="text-label text-ink-2 tabular-nums">15:00–16:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-title font-black text-on-pale">酉</span><span class="text-note font-semibold">닭</span><span class="text-label text-ink-2 tabular-nums">17:00–18:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">戌</span><span class="text-note font-semibold">개</span><span class="text-label text-ink-2 tabular-nums">19:00–20:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="ko" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-title font-black text-on-deep">亥</span><span class="text-note font-semibold">돼지</span><span class="text-label text-ink-2 tabular-nums">21:00–22:59</span></li>
           </ul>
         </figure>
-        <p class="m-0 text-sm leading-normal text-ink-2">칸마다 오행에 맞춰 <span lang="ko">오방색</span>으로 칠했어요. 목은 푸른색, 화는 붉은색, 토는 노란색, 금은 흰색, 수는 검은색이에요. 앱에서도 내 사주를 같은 색으로 보여 줘요.</p>
+        <p class="m-0 text-small leading-normal text-ink-2">칸마다 오행에 맞춰 <span lang="ko">오방색</span>으로 칠했어요. 목은 푸른색, 화는 붉은색, 토는 노란색, 금은 흰색, 수는 검은색이에요. 앱에서도 내 사주를 같은 색으로 보여 줘요.</p>
       </section>
 
       <section class="flex flex-col gap-5" aria-labelledby="pillars">
-        <h2 id="pillars" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">3</span>네 기둥 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">사주</span></h2>
+        <h2 id="pillars" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">3</span>네 기둥 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">사주</span></h2>
         <div class="flex flex-col gap-6 sm:flex-row sm:items-start">
           <figure class="m-0 inline-flex shrink-0 flex-col gap-2 self-start" aria-label="사주 그림: 시주, 일주, 월주, 년주 네 기둥에 두 칸씩, 일주의 윗칸에 ‘나’라는 도장이 찍혀 있어요.">
             <div aria-hidden="true" class="relative grid w-max border border-grid" style="grid-template-columns: repeat(4, 52px); grid-template-rows: repeat(2, 52px)">
               <span></span><span class="border-l border-grid"></span><span class="border-l border-grid"></span><span class="border-l border-grid"></span>
               <span class="border-t border-grid"></span><span class="border-t border-l border-grid"></span><span class="border-t border-l border-grid"></span><span class="border-t border-l border-grid"></span>
-              <span class="pointer-events-none absolute -rotate-8 rounded-[5px] border-[3px] border-seal" style="width: 62px; height: 62px; left: 47px; top: -5px; box-shadow: 0 0 0 1.5px var(--color-paper), inset 0 0 0 1.5px var(--color-paper)"></span>
+              <span class="pointer-events-none absolute -rotate-8 rounded-print border-[3px] border-seal" style="width: 62px; height: 62px; left: 47px; top: -5px; box-shadow: 0 0 0 1.5px var(--color-paper), inset 0 0 0 1.5px var(--color-paper)"></span>
             </div>
             <div aria-hidden="true" class="grid w-max" style="grid-template-columns: repeat(4, 52px); padding-left: 1px">
-              <span class="text-center text-[11px] font-semibold tracking-[0.1em] text-ink-2 uppercase">시주</span>
-              <span class="flex flex-col items-center gap-0.5 text-center"><span class="text-[11px] font-semibold tracking-[0.1em] text-ink-2 uppercase">일주</span><span class="text-[11px] font-semibold text-seal">나</span></span>
-              <span class="text-center text-[11px] font-semibold tracking-[0.1em] text-ink-2 uppercase">월주</span>
-              <span class="text-center text-[11px] font-semibold tracking-[0.1em] text-ink-2 uppercase">년주</span>
+              <span class="text-center text-meta text-ink-2">시주</span>
+              <span class="flex flex-col items-center gap-0.5 text-center"><span class="text-meta text-ink-2">일주</span><span class="text-label font-semibold text-seal">나</span></span>
+              <span class="text-center text-meta text-ink-2">월주</span>
+              <span class="text-center text-meta text-ink-2">년주</span>
             </div>
           </figure>
           <dl class="m-0 flex flex-col gap-3">
-            <div class="flex flex-col gap-0.5"><dt class="text-[15px] font-semibold">년주 <span lang="ko" class="font-medium text-ink-2">年柱</span></dt><dd class="m-0 text-[15px] leading-normal">집안의 뿌리와 바깥세상, 남에게 보이는 모습이에요. 띠가 바로 여기서 나와요.</dd></div>
-            <div class="flex flex-col gap-0.5"><dt class="text-[15px] font-semibold">월주 <span lang="ko" class="font-medium text-ink-2">月柱</span></dt><dd class="m-0 text-[15px] leading-normal">부모, 일, 젊은 시절이에요. 태어난 계절이 담겨 있어서 사주 전체의 분위기를 크게 좌우해요.</dd></div>
-            <div class="flex flex-col gap-0.5"><dt class="text-[15px] font-semibold">일주 <span lang="ko" class="font-medium text-ink-2">日柱</span></dt><dd class="m-0 text-[15px] leading-normal">나 자신이에요. 윗글자가 나를 뜻하는 일간이고, 아랫글자는 배우자와 집이에요.</dd></div>
-            <div class="flex flex-col gap-0.5"><dt class="text-[15px] font-semibold">시주 <span lang="ko" class="font-medium text-ink-2">時柱</span></dt><dd class="m-0 text-[15px] leading-normal">자녀와 노년, 남에게 잘 보이지 않는 속마음이에요. 두 시간마다 바뀌어서 태어난 시간이 중요해요.</dd></div>
+            <div class="flex flex-col gap-0.5"><dt class="text-small font-semibold">년주 <span lang="ko" class="font-medium text-ink-2">年柱</span></dt><dd class="m-0 text-small leading-normal">집안의 뿌리와 바깥세상, 남에게 보이는 모습이에요. 띠가 바로 여기서 나와요.</dd></div>
+            <div class="flex flex-col gap-0.5"><dt class="text-small font-semibold">월주 <span lang="ko" class="font-medium text-ink-2">月柱</span></dt><dd class="m-0 text-small leading-normal">부모, 일, 젊은 시절이에요. 태어난 계절이 담겨 있어서 사주 전체의 분위기를 크게 좌우해요.</dd></div>
+            <div class="flex flex-col gap-0.5"><dt class="text-small font-semibold">일주 <span lang="ko" class="font-medium text-ink-2">日柱</span></dt><dd class="m-0 text-small leading-normal">나 자신이에요. 윗글자가 나를 뜻하는 일간이고, 아랫글자는 배우자와 집이에요.</dd></div>
+            <div class="flex flex-col gap-0.5"><dt class="text-small font-semibold">시주 <span lang="ko" class="font-medium text-ink-2">時柱</span></dt><dd class="m-0 text-small leading-normal">자녀와 노년, 남에게 잘 보이지 않는 속마음이에요. 두 시간마다 바뀌어서 태어난 시간이 중요해요.</dd></div>
           </dl>
         </div>
-        <p class="m-0 text-sm leading-normal text-ink-2">옛 만세력처럼 오른쪽부터 년주, 월주, 일주, 시주 순으로 적어요.</p>
+        <p class="m-0 text-small leading-normal text-ink-2">옛 만세력처럼 오른쪽부터 년주, 월주, 일주, 시주 순으로 적어요.</p>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="daymaster">
-        <h2 id="daymaster" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">4</span>나를 뜻하는 글자 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">일간 · 日干</span></h2>
-        <p class="m-0 text-[17px] leading-relaxed">일주의 윗글자가 바로 <b class="font-semibold">나</b>예요. 사주의 나머지 글자는 모두 이 글자를 기준으로 봐요. 어떤 오행이 힘이 되는지 힘을 빼는지, 어떤 글자가 친구인지 상사인지, 어떤 해가 수월한지 힘든지 모두 <em>그 일간에게</em> 그렇다는 뜻이에요. 일간은 천간마다 하나씩 열 가지예요. 큰 나무, 덩굴, 태양, 촛불, 큰 산, 텃밭, 바위, 보석, 바다, 빗물. 대부분 자기 일간에서 생각보다 금방 자기 모습을 찾아내요. 인정하기 싫을 만큼요.</p>
+        <h2 id="daymaster" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">4</span>나를 뜻하는 글자 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">일간 · 日干</span></h2>
+        <p class="m-0 text-body leading-relaxed">일주의 윗글자가 바로 <b class="font-semibold">나</b>예요. 사주의 나머지 글자는 모두 이 글자를 기준으로 봐요. 어떤 오행이 힘이 되는지 힘을 빼는지, 어떤 글자가 친구인지 상사인지, 어떤 해가 수월한지 힘든지 모두 <em>그 일간에게</em> 그렇다는 뜻이에요. 일간은 천간마다 하나씩 열 가지예요. 큰 나무, 덩굴, 태양, 촛불, 큰 산, 텃밭, 바위, 보석, 바다, 빗물. 대부분 자기 일간에서 생각보다 금방 자기 모습을 찾아내요. 인정하기 싫을 만큼요.</p>
       </section>
 
       <section class="flex flex-col gap-5" aria-labelledby="elements">
-        <h2 id="elements" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">5</span>다섯 가지 기운 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">오행 · 五行</span></h2>
+        <h2 id="elements" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">5</span>다섯 가지 기운 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">오행 · 五行</span></h2>
         <figure class="m-0 flex flex-col items-center gap-3">
           <svg viewBox="0 0 360 312" class="w-full max-w-[22rem]" role="img" aria-label="원 위에 놓인 오행. 바깥 둘레를 따라 하나가 다음 것을 살려요. 목은 화를, 화는 토를, 토는 금을, 금은 수를, 수는 목을 살려요. 가운데를 가로질러 하나가 다른 하나를 눌러요. 목은 토를, 토는 수를, 수는 화를, 화는 금을, 금은 목을 눌러요.">
             <defs>
@@ -174,50 +174,50 @@
               <text x="47" y="135.5" text-anchor="end">수</text>
             </g>
           </svg>
-          <figcaption class="flex flex-wrap justify-center gap-x-5 gap-y-1 text-[13px] text-ink-2">
+          <figcaption class="flex flex-wrap justify-center gap-x-5 gap-y-1 text-note text-ink-2">
             <span class="inline-flex items-center gap-2"><svg aria-hidden="true" width="22" height="8" viewBox="0 0 22 8"><path d="M0 4H18" class="stroke-ink" stroke-width="1.6" /><path d="M16 1L21 4L16 7z" class="fill-ink" /></svg>다음 것을 살려요</span>
             <span class="inline-flex items-center gap-2"><svg aria-hidden="true" width="22" height="8" viewBox="0 0 22 8"><path d="M0 4H18" class="stroke-seal" stroke-width="1.4" stroke-dasharray="4 4" /><path d="M16 1L21 4L16 7z" class="fill-seal" /></svg>하나를 눌러요</span>
           </figcaption>
         </figure>
-        <p class="m-0 text-[17px] leading-relaxed">나무는 불을 지피고, 불은 타고 남은 재로 흙이 되고, 흙은 쇠를 품고, 쇠에는 물이 맺히고(칼날에 맺힌 이슬처럼), 물은 다시 나무를 키워요. 저마다 다른 하나를 누르기도 해요. 나무는 흙을 파고들고, 흙은 물을 막고, 물은 불을 끄고, 불은 쇠를 녹이고, 쇠는 나무를 베요. 내 여덟 글자에 오행이 각각 몇 개씩 있는지 세어 보세요. 어느 하나가 유난히 많은지, 아예 없는지에서 풀이가 시작돼요.</p>
+        <p class="m-0 text-body leading-relaxed">나무는 불을 지피고, 불은 타고 남은 재로 흙이 되고, 흙은 쇠를 품고, 쇠에는 물이 맺히고(칼날에 맺힌 이슬처럼), 물은 다시 나무를 키워요. 저마다 다른 하나를 누르기도 해요. 나무는 흙을 파고들고, 흙은 물을 막고, 물은 불을 끄고, 불은 쇠를 녹이고, 쇠는 나무를 베요. 내 여덟 글자에 오행이 각각 몇 개씩 있는지 세어 보세요. 어느 하나가 유난히 많은지, 아예 없는지에서 풀이가 시작돼요.</p>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="gods">
-        <h2 id="gods" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">6</span>열 가지 역할 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">십성 · 十星</span></h2>
-        <p class="m-0 text-[17px] leading-relaxed">사주의 글자는 오행이 무엇인지, 음양이 일간과 같은지에 따라 일간에게 열 가지 역할 중 하나를 해요. 나와 같은 오행은 <b class="font-semibold">친구이자 경쟁자</b>, 내가 낳는 오행은 <b class="font-semibold">표현</b>, 내가 누르는 오행은 <b class="font-semibold">재물</b>, 나를 누르는 오행은 <b class="font-semibold">압박과 직장</b>, 나를 낳는 오행은 <b class="font-semibold">도움과 배움</b>이에요. 저마다 순한 쪽과 센 쪽, 두 가지로 나뉘어요.</p>
-        <p class="m-0 text-[17px] leading-relaxed">앱에서는 비견, 겁재, 식신, 상관, 편재, 정재, 편관, 정관, 편인, 정인이라고 부르고, 하루와 한 달, 한 해, 대운을 모두 이 역할로 풀어요. 궁합에서는 배우자성도 이 역할 가운데서 찾아요.</p>
+        <h2 id="gods" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">6</span>열 가지 역할 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">십성 · 十星</span></h2>
+        <p class="m-0 text-body leading-relaxed">사주의 글자는 오행이 무엇인지, 음양이 일간과 같은지에 따라 일간에게 열 가지 역할 중 하나를 해요. 나와 같은 오행은 <b class="font-semibold">친구이자 경쟁자</b>, 내가 낳는 오행은 <b class="font-semibold">표현</b>, 내가 누르는 오행은 <b class="font-semibold">재물</b>, 나를 누르는 오행은 <b class="font-semibold">압박과 직장</b>, 나를 낳는 오행은 <b class="font-semibold">도움과 배움</b>이에요. 저마다 순한 쪽과 센 쪽, 두 가지로 나뉘어요.</p>
+        <p class="m-0 text-body leading-relaxed">앱에서는 비견, 겁재, 식신, 상관, 편재, 정재, 편관, 정관, 편인, 정인이라고 부르고, 하루와 한 달, 한 해, 대운을 모두 이 역할로 풀어요. 궁합에서는 배우자성도 이 역할 가운데서 찾아요.</p>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="timing">
-        <h2 id="timing" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">7</span>운의 흐름 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">대운 · 세운</span></h2>
-        <p class="m-0 text-[17px] leading-relaxed">삶은 10년마다 바뀌는 <b class="font-semibold">대운</b>으로 흘러가요. 대운은 월주에서 한 칸씩 앞으로, 또는 거꾸로 나아가요. 해마다 그해의 기둥(세운)이 들어오고, 달마다, 날마다 들어오는 기둥도 있어요. 이것들을 내 사주와 맞춰 보면 ‘직장운이 트이는 해’, ‘충이 드는 해’, ‘조용한 10년’ 같은 말이 나와요. 다들 가장 궁금해하는 부분이고, 앱의 오늘 탭과 운의 흐름 탭이 바로 이걸 보여 줘요.</p>
+        <h2 id="timing" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">7</span>운의 흐름 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">대운 · 세운</span></h2>
+        <p class="m-0 text-body leading-relaxed">삶은 10년마다 바뀌는 <b class="font-semibold">대운</b>으로 흘러가요. 대운은 월주에서 한 칸씩 앞으로, 또는 거꾸로 나아가요. 해마다 그해의 기둥(세운)이 들어오고, 달마다, 날마다 들어오는 기둥도 있어요. 이것들을 내 사주와 맞춰 보면 ‘직장운이 트이는 해’, ‘충이 드는 해’, ‘조용한 10년’ 같은 말이 나와요. 다들 가장 궁금해하는 부분이고, 앱의 오늘 탭과 운의 흐름 탭이 바로 이걸 보여 줘요.</p>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="hour">
-        <h2 id="hour" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">8</span>태어난 시가 중요한 이유 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">진태양시</span></h2>
-        <p class="m-0 text-[17px] leading-relaxed">시주는 두 시간마다 바뀌어서, 14:50에 태어난 사람과 15:10에 태어난 사람은 사주가 달라요. 전통적으로는 시계 시간을 <b class="font-semibold">진태양시</b>로 고쳐서 봐요. 같은 시간대 안에서도 정오에 해가 머리 위에 오는 때는 곳마다 다르고, 서울은 시계보다 30분쯤 늦어요. 앱은 태어난 도시에 맞춰 이 보정을 해 줘요. 태어난 시간을 몰라도 나머지 세 기둥만으로 많은 걸 알 수 있어요.</p>
+        <h2 id="hour" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">8</span>태어난 시가 중요한 이유 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">진태양시</span></h2>
+        <p class="m-0 text-body leading-relaxed">시주는 두 시간마다 바뀌어서, 14:50에 태어난 사람과 15:10에 태어난 사람은 사주가 달라요. 전통적으로는 시계 시간을 <b class="font-semibold">진태양시</b>로 고쳐서 봐요. 같은 시간대 안에서도 정오에 해가 머리 위에 오는 때는 곳마다 다르고, 서울은 시계보다 30분쯤 늦어요. 앱은 태어난 도시에 맞춰 이 보정을 해 줘요. 태어난 시간을 몰라도 나머지 세 기둥만으로 많은 걸 알 수 있어요.</p>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="two">
-        <h2 id="two" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">9</span>궁합 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">宮合</span></h2>
-        <p class="m-0 text-[17px] leading-relaxed">궁합은 두 사주를 나란히 놓고 봐요. 두 일간이 서로에게 어떤 사이인지, 어떤 동물끼리 끌리고 부딪히는지, 한쪽에는 넉넉한데 다른 쪽에는 없는 오행이 무엇인지요. 누구와 결혼하라고 정해 주지는 않아요. 다만 두 사람이 왜 늘 그런 식으로 다투는지는 놀랄 만큼 잘 설명해 줘요.</p>
+        <h2 id="two" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">9</span>궁합 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">宮合</span></h2>
+        <p class="m-0 text-body leading-relaxed">궁합은 두 사주를 나란히 놓고 봐요. 두 일간이 서로에게 어떤 사이인지, 어떤 동물끼리 끌리고 부딪히는지, 한쪽에는 넉넉한데 다른 쪽에는 없는 오행이 무엇인지요. 누구와 결혼하라고 정해 주지는 않아요. 다만 두 사람이 왜 늘 그런 식으로 다투는지는 놀랄 만큼 잘 설명해 줘요.</p>
       </section>
 
       <section class="flex flex-col gap-4" aria-labelledby="serious">
-        <h2 id="serious" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-[28px] leading-tight font-medium"><span aria-hidden="true" class="text-lg text-seal">10</span>얼마나 믿어야 할까 <span lang="ko" class="font-hanja text-base font-medium text-ink-2">재미로</span></h2>
-        <p class="m-0 text-[17px] leading-relaxed">나에 대한 좋은 대화 한 번만큼요. 사주는 오랜 전통이 있는 거울이에요. 앞날을 알지는 못하지만, 어렴풋이 짐작하던 것을 말로 꺼내 주는 데는 놀랄 만큼 능하고, 언제 밀어붙이고 언제 쉬어 갈지 가늠하는 달력도 되어 줘요. 재미있게 보고, 따져도 보세요. 다만 사주만 보고 계약서에 도장 찍지는 마세요.</p>
+        <h2 id="serious" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">10</span>얼마나 믿어야 할까 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">재미로</span></h2>
+        <p class="m-0 text-body leading-relaxed">나에 대한 좋은 대화 한 번만큼요. 사주는 오랜 전통이 있는 거울이에요. 앞날을 알지는 못하지만, 어렴풋이 짐작하던 것을 말로 꺼내 주는 데는 놀랄 만큼 능하고, 언제 밀어붙이고 언제 쉬어 갈지 가늠하는 달력도 되어 줘요. 재미있게 보고, 따져도 보세요. 다만 사주만 보고 계약서에 도장 찍지는 마세요.</p>
       </section>
 
       <hr class="m-0 border-0 border-t border-hairline" />
 
       <section class="flex flex-col items-start gap-4" aria-labelledby="yours">
-        <h2 id="yours" class="m-0 font-display text-[28px] leading-tight font-medium">이제 내 사주를 볼 차례</h2>
-        <p class="m-0 text-[17px] leading-relaxed">1분이면 충분해요. 태어난 날, 알면 태어난 시간, 그리고 태어난 도시만 있으면 돼요. 입력한 내용은 이 기기 밖으로 나가지 않아요.</p>
-        <a href="app/" class="inline-flex min-h-13 items-center justify-center rounded-md bg-ink px-6 text-base font-semibold text-paper no-underline active:bg-ink/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-seal">내 사주 보기</a>
+        <h2 id="yours" class="m-0 font-display text-headline-sm leading-tight font-medium">이제 내 사주를 볼 차례</h2>
+        <p class="m-0 text-body leading-relaxed">1분이면 충분해요. 태어난 날, 알면 태어난 시간, 그리고 태어난 도시만 있으면 돼요. 입력한 내용은 이 기기 밖으로 나가지 않아요.</p>
+        <a href="app/" class="inline-flex min-h-13 items-center justify-center rounded-control bg-action px-6 text-body font-semibold text-on-deep no-underline active:bg-action/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-seal">내 사주 보기</a>
       </section>
     </main>
 
-    <footer class="mx-auto flex max-w-2xl flex-col gap-2 px-6 pb-[calc(var(--inset-bottom)+2.5rem)] text-[13px] leading-normal text-ink-2">
+    <footer class="mx-auto flex max-w-2xl flex-col gap-2 px-6 pb-[calc(var(--inset-bottom)+2.5rem)] text-note leading-normal text-ink-2">
       <nav aria-label="Born Eight 페이지" class="flex flex-wrap gap-x-4 gap-y-1">
         <a href="app/" class="text-ink underline decoration-1 underline-offset-4">Born Eight 열기</a>
         <a href="how-it-works.ko.html" class="text-ink underline decoration-1 underline-offset-4">사주 계산 방법</a>
