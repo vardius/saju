@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <script>try{var a=JSON.parse(localStorage.getItem("saju-settings")).state.appearance;if(a==="light"||a==="dark")document.documentElement.dataset.theme=a}catch(e){};try{var f={"small":0.9,"default":1,"large":1.15,"larger":1.3,"largest":1.5},s=JSON.parse(localStorage.getItem("saju-settings")).state.textSize;if(Object.prototype.hasOwnProperty.call(f,s))document.documentElement.style.setProperty("--type-own",f[s])}catch(e){}</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f2ed" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121010" />
+    <title>四柱八字是什么？ · Born Eight</title>
+    <meta name="description" content="用大白话讲韩国四柱（Saju，사주）：八个字、日主、五行、十神、大运，还有出生时辰为什么要紧。" />
+    <meta name="author" content="Vardius" />
+    <meta property="og:title" content="四柱八字是什么？" />
+    <meta property="og:description" content="用大白话讲韩国的四柱八字。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://borneight.com/what-is-saju.zh.html" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="alternate" hreflang="en" href="https://borneight.com/what-is-saju.html" />
+    <link rel="alternate" hreflang="es" href="https://borneight.com/what-is-saju.es.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://borneight.com/what-is-saju.pt.html" />
+    <link rel="alternate" hreflang="de" href="https://borneight.com/what-is-saju.de.html" />
+    <link rel="alternate" hreflang="pl" href="https://borneight.com/what-is-saju.pl.html" />
+    <link rel="alternate" hreflang="ko" href="https://borneight.com/what-is-saju.ko.html" />
+    <link rel="alternate" hreflang="ja" href="https://borneight.com/what-is-saju.ja.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://borneight.com/what-is-saju.zh.html" />
+    <link rel="alternate" hreflang="x-default" href="https://borneight.com/what-is-saju.html" />
+    <script type="module" crossorigin src="/assets/index-DTYrnsZ-.js"></script>
+    <script type="module" crossorigin src="/assets/article-C7iMRwdD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CKLBW8xu.css">
+  </head>
+  <body>
+    <div aria-hidden="true" class="pointer-events-none fixed inset-x-0 top-0 z-50 bg-paper" style="height: max(4px, var(--inset-top))">
+      <div class="flex h-1 w-full"><span class="flex-1 bg-wood"></span><span class="flex-1 bg-fire"></span><span class="flex-1 bg-earth"></span><span class="box-border flex-1 border-y border-ink bg-metal"></span><span class="flex-1 bg-water"></span></div>
+    </div>
+
+    <header class="mx-auto flex max-w-2xl items-center justify-between gap-4 px-6 pt-[calc(var(--inset-top)+1.75rem)]">
+      <a href="./" class="inline-flex items-center gap-2.5 rounded-control text-ink no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-seal">
+        <img src="/icon.svg" alt="" aria-hidden="true" width="40" height="40" class="shrink-0" />
+        <span class="font-display text-title-sm font-semibold tracking-tight">Born Eight</span>
+      </a>
+      <a href="app/" class="inline-flex min-h-11 items-center gap-1 rounded-control px-2 text-small font-semibold text-ink underline decoration-1 underline-offset-4 focus-visible:outline-2 focus-visible:outline-seal">打开App</a>
+    </header>
+
+    <main class="mx-auto flex max-w-2xl flex-col gap-14 px-6 pt-12 pb-16">
+      <div class="relative flex flex-col gap-4 pr-8">
+        <p class="m-0 text-label font-semibold text-ink-2">大白话指南</p>
+        <h1 class="m-0 font-display text-display-sm leading-[1.05] font-medium tracking-tight">四柱八字是什么？</h1>
+        <p class="m-0 max-w-[34rem] text-title-sm leading-normal text-ink-2">韩国传统的四柱八字，不用啃大段文字。在这里花十分钟，App里的命盘你就看得懂了。</p>
+        <span aria-hidden="true" lang="ko" class="pointer-events-none absolute top-1 right-0 font-hanja text-label leading-none font-medium tracking-[0.2em] text-ink-2 [writing-mode:vertical-rl]">사주란 무엇인가</span>
+      </div>
+
+      <section class="flex flex-col gap-4" aria-labelledby="breath">
+        <h2 id="breath" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">1</span>一句话说清 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">사주 · 四柱</span></h2>
+        <p class="m-0 text-body leading-relaxed"><b class="font-semibold">Saju</b>是韩语里的“四柱”。它从出生的那一刻看一个人：年、月、日、时各成一柱，每柱两个字，一共八个字（사주팔자，四柱八字）。合在一起看，说的是性情、身边的人，还有人生的节奏。</p>
+        <p class="m-0 text-body leading-relaxed">它源自中国的八字，在韩国早已融入日常：结婚前看，换工作前看，平平常常的星期二也看。它是流传千年的一种看法，不是科学：那些你对自己隐约知道的事，它帮你说出来。</p>
+      </section>
+
+      <section class="flex flex-col gap-5" aria-labelledby="wheels">
+        <div class="flex flex-col gap-3">
+          <h2 id="wheels" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">2</span>两个轮子，两组字 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">천간 · 지지</span></h2>
+          <p class="m-0 text-body leading-relaxed">时间用两个一起转的轮子来数。十个<b class="font-semibold">天干</b>，各有自己的五行和阴阳。十二个<b class="font-semibold">地支</b>，就是“鼠年”“牛年”里的那些生肖。两个轮子一起转，六十步一轮，每一年、每个月、每一天、每个时辰都有了名字。每一柱，都是上面一个天干，下面一个地支。</p>
+        </div>
+
+        <figure class="m-0 flex flex-col gap-3">
+          <figcaption class="text-label font-semibold text-ink-2">十天干，按五行和阴阳排列</figcaption>
+          <!-- On a phone the table turns: the elements become its rows, yang and yin its two columns. -->
+          <div class="grid grid-flow-col grid-cols-[auto_minmax(0,1fr)_minmax(0,1fr)] grid-rows-[repeat(6,auto)] items-center gap-x-3 gap-y-4 sm:grid-flow-row sm:grid-cols-[auto_repeat(5,minmax(0,1fr))] sm:grid-rows-none sm:items-start sm:gap-x-2 sm:gap-y-3">
+            <span></span>
+            <span class="flex flex-col items-center text-note font-semibold">木<span lang="ko" class="font-hanja font-medium text-ink-2">목</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">火<span lang="ko" class="font-hanja font-medium text-ink-2">화</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">土<span lang="ko" class="font-hanja font-medium text-ink-2">토</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">金<span lang="ko" class="font-hanja font-medium text-ink-2">금</span></span>
+            <span class="flex flex-col items-center text-note font-semibold">水<span lang="ko" class="font-hanja font-medium text-ink-2">수</span></span>
+
+            <span class="text-center text-note font-semibold text-ink-2 sm:pt-3.5 sm:pr-1 sm:text-left">阳 <span lang="ko" class="font-medium">양</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-title font-black text-on-deep">甲</span><span class="text-note font-semibold">甲木</span><span class="text-label leading-tight text-ink-2">大树</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-title font-black text-on-deep">丙</span><span class="text-note font-semibold">丙火</span><span class="text-label leading-tight text-ink-2">太阳</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">戊</span><span class="text-note font-semibold">戊土</span><span class="text-label leading-tight text-ink-2">高山</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-title font-black text-on-pale">庚</span><span class="text-note font-semibold">庚金</span><span class="text-label leading-tight text-ink-2">宝剑</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-title font-black text-on-deep">壬</span><span class="text-note font-semibold">壬水</span><span class="text-label leading-tight text-ink-2">大海</span></span>
+
+            <span class="text-center text-note font-semibold text-ink-2 sm:pt-3.5 sm:pr-1 sm:text-left">阴 <span lang="ko" class="font-medium">음</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-title font-black text-on-deep">乙</span><span class="text-note font-semibold">乙木</span><span class="text-label leading-tight text-ink-2">藤蔓</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-title font-black text-on-deep">丁</span><span class="text-note font-semibold">丁火</span><span class="text-label leading-tight text-ink-2">烛火</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">己</span><span class="text-note font-semibold">己土</span><span class="text-label leading-tight text-ink-2">田园</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-title font-black text-on-pale">辛</span><span class="text-note font-semibold">辛金</span><span class="text-label leading-tight text-ink-2">珠玉</span></span>
+            <span class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-title font-black text-on-deep">癸</span><span class="text-note font-semibold">癸水</span><span class="text-label leading-tight text-ink-2">雨露</span></span>
+          </div>
+        </figure>
+
+        <figure class="m-0 flex flex-col gap-3">
+          <figcaption class="text-label font-semibold text-ink-2">十二地支和对应的时辰</figcaption>
+          <ul role="list" class="m-0 grid list-none grid-cols-4 gap-x-2 gap-y-4 p-0 sm:grid-cols-6">
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-title font-black text-on-deep">子</span><span class="text-note font-semibold">鼠</span><span class="text-label text-ink-2 tabular-nums">23:00–00:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">丑</span><span class="text-note font-semibold">牛</span><span class="text-label text-ink-2 tabular-nums">01:00–02:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-title font-black text-on-deep">寅</span><span class="text-note font-semibold">虎</span><span class="text-label text-ink-2 tabular-nums">03:00–04:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-wood font-hanja text-title font-black text-on-deep">卯</span><span class="text-note font-semibold">兔</span><span class="text-label text-ink-2 tabular-nums">05:00–06:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">辰</span><span class="text-note font-semibold">龙</span><span class="text-label text-ink-2 tabular-nums">07:00–08:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-title font-black text-on-deep">巳</span><span class="text-note font-semibold">蛇</span><span class="text-label text-ink-2 tabular-nums">09:00–10:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-fire font-hanja text-title font-black text-on-deep">午</span><span class="text-note font-semibold">马</span><span class="text-label text-ink-2 tabular-nums">11:00–12:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">未</span><span class="text-note font-semibold">羊</span><span class="text-label text-ink-2 tabular-nums">13:00–14:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-title font-black text-on-pale">申</span><span class="text-note font-semibold">猴</span><span class="text-label text-ink-2 tabular-nums">15:00–16:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-metal font-hanja text-title font-black text-on-pale">酉</span><span class="text-note font-semibold">鸡</span><span class="text-label text-ink-2 tabular-nums">17:00–18:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-earth font-hanja text-title font-black text-on-pale">戌</span><span class="text-note font-semibold">狗</span><span class="text-label text-ink-2 tabular-nums">19:00–20:59</span></li>
+            <li class="flex flex-col items-center gap-1 text-center"><span lang="zh-Hans" class="grid size-12 place-items-center border border-ink bg-water font-hanja text-title font-black text-on-deep">亥</span><span class="text-note font-semibold">猪</span><span class="text-label text-ink-2 tabular-nums">21:00–22:59</span></li>
+          </ul>
+        </figure>
+        <p class="m-0 text-small leading-normal text-ink-2">每个格子按五行上色，用的是韩国传统的五方色（<span lang="ko">오방색</span>）：木是青色，火是红色，土是黄色，金是白色，水是黑色。App里的命盘也是这样上色。</p>
+      </section>
+
+      <section class="flex flex-col gap-5" aria-labelledby="pillars">
+        <h2 id="pillars" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">3</span>四柱 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">사주</span></h2>
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-start">
+          <figure class="m-0 inline-flex shrink-0 flex-col gap-2 self-start" aria-label="一张命盘：时、日、月、年四列，每列两格，日柱上面那一格盖着印，代表你。">
+            <div aria-hidden="true" class="relative grid w-max border border-grid" style="grid-template-columns: repeat(4, 52px); grid-template-rows: repeat(2, 52px)">
+              <span></span><span class="border-l border-grid"></span><span class="border-l border-grid"></span><span class="border-l border-grid"></span>
+              <span class="border-t border-grid"></span><span class="border-t border-l border-grid"></span><span class="border-t border-l border-grid"></span><span class="border-t border-l border-grid"></span>
+              <span class="pointer-events-none absolute -rotate-8 rounded-print border-[3px] border-seal" style="width: 62px; height: 62px; left: 47px; top: -5px; box-shadow: 0 0 0 1.5px var(--color-paper), inset 0 0 0 1.5px var(--color-paper)"></span>
+            </div>
+            <div aria-hidden="true" class="grid w-max" style="grid-template-columns: repeat(4, 52px); padding-left: 1px">
+              <span class="text-center text-meta text-ink-2">时柱</span>
+              <span class="flex flex-col items-center gap-0.5 text-center"><span class="text-meta text-ink-2">日柱</span><span class="text-label font-semibold text-seal">你</span></span>
+              <span class="text-center text-meta text-ink-2">月柱</span>
+              <span class="text-center text-meta text-ink-2">年柱</span>
+            </div>
+          </figure>
+          <dl class="m-0 flex flex-col gap-3">
+            <div class="flex flex-col gap-0.5"><dt class="text-small font-semibold">年柱 <span lang="ko" class="font-medium text-ink-2">년주</span></dt><dd class="m-0 text-small leading-normal">你的根，还有外面的世界；你给人的印象。平时说的生肖就在这里。</dd></div>
+            <div class="flex flex-col gap-0.5"><dt class="text-small font-semibold">月柱 <span lang="ko" class="font-medium text-ink-2">월주</span></dt><dd class="m-0 text-small leading-normal">父母、工作和年轻的时候。这是你出生的季节，命盘的基调多半由它定下。</dd></div>
+            <div class="flex flex-col gap-0.5"><dt class="text-small font-semibold">日柱 <span lang="ko" class="font-medium text-ink-2">일주</span></dt><dd class="m-0 text-small leading-normal">你自己。上面的字是日主，代表你；下面的字是伴侣和家。</dd></div>
+            <div class="flex flex-col gap-0.5"><dt class="text-small font-semibold">时柱 <span lang="ko" class="font-medium text-ink-2">시주</span></dt><dd class="m-0 text-small leading-normal">子女、晚年，还有放在心里的事。它每两个小时一换，所以出生时间很要紧。</dd></div>
+          </dl>
+        </div>
+        <p class="m-0 text-small leading-normal text-ink-2">命盘从右往左写，和老黄历一样：年、月、日、时。</p>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="daymaster">
+        <h2 id="daymaster" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">4</span>日主 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">일간 · 日干</span></h2>
+        <p class="m-0 text-body leading-relaxed">日柱上面的字，就是<b class="font-semibold">你</b>。命盘里其余的一切都对照着它来看：哪个五行帮忙、哪个耗力，哪个字是朋友、哪个是上司，哪一年轻松、哪一年吃力，都是<em>对这个日主</em>来说的。日主一共十种，每个天干一种：大树、藤蔓、太阳、烛火、高山、田园、宝剑、珠玉、大海、雨露。大多数人认出自己的速度，比嘴上承认的要快。</p>
+      </section>
+
+      <section class="flex flex-col gap-5" aria-labelledby="elements">
+        <h2 id="elements" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">5</span>五行 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">오행 · 五行</span></h2>
+        <figure class="m-0 flex flex-col items-center gap-3">
+          <svg viewBox="0 0 360 312" class="w-full max-w-[22rem]" role="img" aria-label="五行排成一圈。沿着外圈，一个生下一个：木生火，火生土，土生金，金生水，水生木。穿过中间，一个克另一个：木克土，土克水，水克火，火克金，金克木。">
+            <defs>
+              <marker id="feeds" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fill-ink" /></marker>
+              <marker id="checks" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fill-seal" /></marker>
+            </defs>
+            <g fill="none" class="stroke-ink" stroke-width="1.6" marker-end="url(#feeds)">
+              <path d="M212.2 59.8A110 110 0 0 1 270.1 101.9" />
+              <path d="M290 163.1A110 110 0 0 1 267.8 231.2" />
+              <path d="M215.8 269A110 110 0 0 1 144.2 269" />
+              <path d="M92.2 231.2A110 110 0 0 1 70 163.1" />
+              <path d="M89.9 101.9A110 110 0 0 1 147.8 59.8" />
+            </g>
+            <g fill="none" class="stroke-seal" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#checks)">
+              <path d="M189.3 83.5L234.2 221.7" />
+              <path d="M220.4 236.4L102.9 151" />
+              <path d="M105.4 131L250.6 131" />
+              <path d="M260.3 148.6L142.8 234" />
+              <path d="M124.6 225.5L169.5 87.3" />
+            </g>
+            <g class="font-hanja" font-weight="900" font-size="24" text-anchor="middle" lang="zh-Hans">
+              <rect x="158" y="33" width="44" height="44" class="fill-wood stroke-ink" /><text x="180" y="63.5" class="fill-on-deep">木</text>
+              <rect x="262.6" y="109" width="44" height="44" class="fill-fire stroke-ink" /><text x="284.6" y="139.5" class="fill-on-deep">火</text>
+              <rect x="222.7" y="232" width="44" height="44" class="fill-earth stroke-ink" /><text x="244.7" y="262.5" class="fill-on-pale">土</text>
+              <rect x="93.3" y="232" width="44" height="44" class="fill-metal stroke-ink" /><text x="115.3" y="262.5" class="fill-on-pale">金</text>
+              <rect x="53.4" y="109" width="44" height="44" class="fill-water stroke-ink" /><text x="75.4" y="139.5" class="fill-on-deep">水</text>
+            </g>
+            <g class="font-sans fill-ink" font-size="13" font-weight="600" lang="ko">
+              <text x="180" y="22" text-anchor="middle">목</text>
+              <text x="313" y="135.5" text-anchor="start">화</text>
+              <text x="244.7" y="294" text-anchor="middle">토</text>
+              <text x="115.3" y="294" text-anchor="middle">금</text>
+              <text x="47" y="135.5" text-anchor="end">수</text>
+            </g>
+          </svg>
+          <figcaption class="flex flex-wrap justify-center gap-x-5 gap-y-1 text-note text-ink-2">
+            <span class="inline-flex items-center gap-2"><svg aria-hidden="true" width="22" height="8" viewBox="0 0 22 8"><path d="M0 4H18" class="stroke-ink" stroke-width="1.6" /><path d="M16 1L21 4L16 7z" class="fill-ink" /></svg>相生</span>
+            <span class="inline-flex items-center gap-2"><svg aria-hidden="true" width="22" height="8" viewBox="0 0 22 8"><path d="M0 4H18" class="stroke-seal" stroke-width="1.4" stroke-dasharray="4 4" /><path d="M16 1L21 4L16 7z" class="fill-seal" /></svg>相克</span>
+          </figcaption>
+        </figure>
+        <p class="m-0 text-body leading-relaxed">木能生火，火烧成土（灰烬），土里出金，金上凝水（刀刃上的露水），水养树木。它们也互相克制：木破开土，土挡住水，水浇灭火，火熔化金，金砍断木。数一数你的八个字里各有几个：哪个太多，哪个一个也没有，解读就从这里开始。</p>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="gods">
+        <h2 id="gods" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">6</span>十神 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">십성 · 十星</span></h2>
+        <p class="m-0 text-body leading-relaxed">命盘里的每个字，对日主来说都扮演十种角色之一，看它属于哪个五行，也看阴阳和你一不一样。五行相同的，是<b class="font-semibold">朋友或对手</b>；你所生的，是<b class="font-semibold">表达</b>；你所克的，是<b class="font-semibold">钱财</b>；克你的，是<b class="font-semibold">压力和事业</b>；生你的，是<b class="font-semibold">支持和学习</b>。每一种，都有温和的一面和猛烈的一面。</p>
+        <p class="m-0 text-body leading-relaxed">它们叫比肩、劫财、食神、伤官、偏财、正财、七杀、正官、偏印和正印，App用它们来读每一天、每个月、每一年和每一步大运。看两个人的时候，它们也用来找配偶星。</p>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="timing">
+        <h2 id="timing" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">7</span>运势 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">대운 · 세운</span></h2>
+        <p class="m-0 text-body leading-relaxed">人生十年一步<b class="font-semibold">大运</b>（대운），从月柱开始，顺着或倒着往下走；每一年也有自己的一柱，叫流年（세운），每个月、每一天也一样。拿它们对照你的命盘，就有了“事业的一年”“相冲的一年”“平静的十年”这些说法。大家问得最多的就是这一部分，App里的“今天”和“运势”两栏就是为它准备的。</p>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="hour">
+        <h2 id="hour" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">8</span>出生时间为什么要紧 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">진태양시</span></h2>
+        <p class="m-0 text-body leading-relaxed">时柱每两个小时一换，所以14:50出生和15:10出生，命盘就不一样。传统的做法还会把钟表时间校正成<b class="font-semibold">真太阳时</b>：同一个时区里，中午12点太阳并不是在哪儿都正好当头，比如首尔的太阳就比钟表慢半个小时左右。App会按你出生的城市来校正。不知道出生时间也没关系，另外三柱已经能看出很多。</p>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="two">
+        <h2 id="two" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">9</span>两个人 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">궁합</span></h2>
+        <p class="m-0 text-body leading-relaxed">合盘就是把两张命盘放在一起看：两个日主对彼此意味着什么，哪些生肖相合、哪些相冲，哪些五行一边很多、另一边一个也没有。它不会告诉你该和谁结婚。不过两个人为什么总那样吵架，它有时解释得出奇地好。</p>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="serious">
+        <h2 id="serious" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">10</span>该多认真看待它 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">재미로</span></h2>
+        <p class="m-0 text-body leading-relaxed">就像认真聊一次自己那样。四柱八字是一面传了很久的镜子。它不知道你的未来，却很会替你说出早有预感的事，也像一本日历，提示什么时候往前冲，什么时候歇一歇。尽管享受它，也可以和它争一争，只是别因为它去签什么合同。</p>
+      </section>
+
+      <hr class="m-0 border-0 border-t border-hairline" />
+
+      <section class="flex flex-col items-start gap-4" aria-labelledby="yours">
+        <h2 id="yours" class="m-0 font-display text-headline-sm leading-tight font-medium">来看看你的？</h2>
+        <p class="m-0 text-body leading-relaxed">一分钟就够：出生日期、出生时间（知道的话）和城市。你输入的内容不会离开你的设备。</p>
+        <a href="app/" class="inline-flex min-h-13 items-center justify-center rounded-control bg-action px-6 text-body font-semibold text-on-deep no-underline active:bg-action/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-seal">查看我的命盘</a>
+      </section>
+    </main>
+
+    <footer class="mx-auto flex max-w-2xl flex-col gap-2 px-6 pb-[calc(var(--inset-bottom)+2.5rem)] text-note leading-normal text-ink-2">
+      <nav aria-label="Born Eight 的页面" class="flex flex-wrap gap-x-4 gap-y-1">
+        <a href="app/" class="text-ink underline decoration-1 underline-offset-4">App</a>
+        <a href="how-it-works.zh.html" class="text-ink underline decoration-1 underline-offset-4">命盘是怎么排出来的</a>
+      </nav>
+      <nav data-langs aria-label="其他语言" class="flex flex-wrap gap-x-4">
+        <a href="what-is-saju.html" hreflang="en" lang="en" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">English</a>
+        <a href="what-is-saju.es.html" hreflang="es" lang="es" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Español</a>
+        <a href="what-is-saju.pt.html" hreflang="pt-BR" lang="pt-BR" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Português (Brasil)</a>
+        <a href="what-is-saju.de.html" hreflang="de" lang="de" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Deutsch</a>
+        <a href="what-is-saju.pl.html" hreflang="pl" lang="pl" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Polski</a>
+        <a href="what-is-saju.ko.html" hreflang="ko" lang="ko" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">한국어</a>
+        <a href="what-is-saju.ja.html" hreflang="ja" lang="ja" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">日本語</a>
+      </nav>
+      <p class="m-0">图个乐，我们也直说。一切都在你的设备上计算。</p>
+    </footer>
+  </body>
+</html>

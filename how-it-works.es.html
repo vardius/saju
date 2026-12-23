@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <script>try{var a=JSON.parse(localStorage.getItem("saju-settings")).state.appearance;if(a==="light"||a==="dark")document.documentElement.dataset.theme=a}catch(e){};try{var f={"small":0.9,"default":1,"large":1.15,"larger":1.3,"largest":1.5},s=JSON.parse(localStorage.getItem("saju-settings")).state.textSize;if(Object.prototype.hasOwnProperty.call(f,s))document.documentElement.style.setProperty("--type-own",f[s])}catch(e){}</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f2ed" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121010" />
+    <title>Cómo se calcula la carta · Born Eight</title>
+    <meta name="description" content="Cómo calcula Born Eight una carta de cuatro pilares: términos solares reales, hora solar verdadera, la cuenta de los días, los diez dioses, la fuerza, las décadas, la curva de la suerte y la compatibilidad. Todo en tu dispositivo." />
+    <meta name="author" content="Vardius" />
+    <meta property="og:title" content="Cómo se calcula la carta · Born Eight" />
+    <meta property="og:description" content="Astronomía real, las reglas clásicas y puntuaciones a la vista. Tus datos de nacimiento nunca salen de tu dispositivo." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://borneight.com/how-it-works.es.html" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="alternate" hreflang="en" href="https://borneight.com/how-it-works.html" />
+    <link rel="alternate" hreflang="es" href="https://borneight.com/how-it-works.es.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://borneight.com/how-it-works.pt.html" />
+    <link rel="alternate" hreflang="de" href="https://borneight.com/how-it-works.de.html" />
+    <link rel="alternate" hreflang="pl" href="https://borneight.com/how-it-works.pl.html" />
+    <link rel="alternate" hreflang="ko" href="https://borneight.com/how-it-works.ko.html" />
+    <link rel="alternate" hreflang="ja" href="https://borneight.com/how-it-works.ja.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://borneight.com/how-it-works.zh.html" />
+    <link rel="alternate" hreflang="x-default" href="https://borneight.com/how-it-works.html" />
+    <script type="module" crossorigin src="/assets/index-DTYrnsZ-.js"></script>
+    <script type="module" crossorigin src="/assets/article-C7iMRwdD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CKLBW8xu.css">
+  </head>
+  <body>
+    <div aria-hidden="true" class="pointer-events-none fixed inset-x-0 top-0 z-50 bg-paper" style="height: max(4px, var(--inset-top))">
+      <div class="flex h-1 w-full"><span class="flex-1 bg-wood"></span><span class="flex-1 bg-fire"></span><span class="flex-1 bg-earth"></span><span class="box-border flex-1 border-y border-ink bg-metal"></span><span class="flex-1 bg-water"></span></div>
+    </div>
+
+    <header class="mx-auto flex max-w-2xl items-center justify-between gap-4 px-6 pt-[calc(var(--inset-top)+1.75rem)]">
+      <a href="./" class="inline-flex items-center gap-2.5 rounded-control text-ink no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-seal">
+        <img src="/icon.svg" alt="" aria-hidden="true" width="40" height="40" class="shrink-0" />
+        <span class="font-display text-title-sm font-semibold tracking-tight">Born Eight</span>
+      </a>
+      <a href="app/" class="inline-flex min-h-11 items-center gap-1 rounded-control px-2 text-small font-semibold text-ink underline decoration-1 underline-offset-4 focus-visible:outline-2 focus-visible:outline-seal">Abrir la app</a>
+    </header>
+
+    <main class="mx-auto flex max-w-2xl flex-col gap-14 px-6 pt-12 pb-16">
+      <div class="relative flex flex-col gap-4 pr-8">
+        <p class="m-0 text-label font-semibold text-ink-2">Por dentro</p>
+        <h1 class="m-0 font-display text-display-sm leading-[1.05] font-medium tracking-tight">Cómo se calcula la carta</h1>
+        <p class="m-0 max-w-[34rem] text-title-sm leading-normal text-ink-2">Astronomía real, las reglas clásicas y puntuaciones a la vista. Todo, en tu dispositivo.</p>
+        <span aria-hidden="true" lang="ko" class="pointer-events-none absolute top-1 right-0 font-hanja text-label leading-none font-medium tracking-[0.2em] text-ink-2 [writing-mode:vertical-rl]">계산하는 방법</span>
+      </div>
+
+      <section class="flex flex-col gap-4" aria-labelledby="moment">
+        <h2 id="moment" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">1</span>El momento del nacimiento <span lang="ko" class="font-hanja text-body font-medium text-ink-2">절기</span></h2>
+        <p class="m-0 text-small text-ink-2">La posición del sol decide el año y el mes.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">El sol se calcula para el momento exacto del nacimiento.</b> Una serie VSOP87 truncada (la habitual, de <em>Astronomical Algorithms</em>, de Meeus) con nutación, aberración y ΔT, de modo que los términos solares caen a un minuto, más o menos, de los publicados.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">El año cambia en Ipchun (입춘)</b>, cuando el sol llega a 315°, normalmente el 3 o el 4 de febrero. Si naciste antes, te corresponde el año anterior.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Los meses siguen los doce términos solares</b>, uno cada 30° del sol, no los meses del calendario. El tronco del mes sale del tronco del año por la regla de los cinco tigres.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="solar">
+        <h2 id="solar" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">2</span>Hora solar verdadera <span lang="ko" class="font-hanja text-body font-medium text-ink-2">진태양시</span></h2>
+        <p class="m-0 text-small text-ink-2">El reloj se ajusta antes de leer el día y la hora.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">La longitud del lugar de nacimiento</b> mueve el reloj cuatro minutos por cada grado que lo separa del meridiano de la zona. Seúl va unos 32 minutos por detrás de la hora oficial coreana.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">La ecuación del tiempo</b> suma la oscilación del sol a lo largo del año, hasta unos 16 minutos en un sentido u otro, a partir de la misma posición solar.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Las zonas horarias y el horario de verano</b> salen de la base de datos de zonas horarias de tu dispositivo, con sus reglas históricas, así que un nacimiento de 1955 en Seúl o uno de verano en Varsovia recibe la diferencia horaria que tenía. Una hora que los relojes se saltaron se lee con la diferencia de justo antes del cambio (las 02:30 pasan a ser las 03:30 del horario de verano); de una hora que se repitió se toma la primera vez.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">El día cambia en la medianoche solar</b>, y de 23:00 a 00:59 es la hora de la Rata. Una opción en la pregunta del lugar de nacimiento conserva la hora del reloj tal cual, para quien lee sin el ajuste.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="table">
+        <h2 id="table" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">3</span>Los pilares y lo que llevan <span lang="ko" class="font-hanja text-body font-medium text-ink-2">십성 · 십이운성</span></h2>
+        <p class="m-0 text-small text-ink-2">Las tablas clásicas, antes de cualquier interpretación.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">El pilar del día</b> sale de la cuenta de sesenta días anclada en el número de día juliano (el 1 de octubre de 1949 fue un día <span lang="ko">甲子</span>). El pilar de la hora usa las ramas de dos horas y, para su tronco, la regla de las cinco ratas; entre las 23:00 y la medianoche la hora de la Rata ya pertenece al ciclo del día siguiente, así que su tronco sigue al día siguiente mientras el pilar del día conserva su fecha.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Los diez dioses</b> comparan cada tronco, y el tronco oculto principal de cada rama, con el maestro del día por elemento y polaridad.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Las etapas de la vida</b> (십이운성) siguen al tronco del día por las ramas: los troncos yang, hacia delante desde su rama <span lang="ko">長生</span>; los troncos yin, hacia atrás. <b class="font-semibold">Los caracteres ocultos</b> (지장간) van en el orden clásico, 여기, 중기, 정기, cada uno con su dios y su etapa en la rama del día.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Los vínculos</b> entre pilares: uniones (<span lang="ko">合</span>) y tensiones (<span lang="ko">沖</span>) de los troncos; y, en las ramas, seis armonías (<span lang="ko">六合</span>), alianzas (<span lang="ko">三合</span>, y <span lang="ko">半合</span> solo con el animal central), choques, castigos (<span lang="ko">刑</span>), rupturas (<span lang="ko">破</span>), daños (<span lang="ko">害</span>), rencores (<span lang="ko">怨嗔</span>) y puertas de los espíritus (<span lang="ko">鬼門</span>). Comprobados con dos cartas de una app coreana de 만세력.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Los rasgos especiales</b> (신살) usan las tablas habituales: la Flor de Durazno, el Caballo Viajero y el Dosel, a partir de los animales del año y del día; el Benefactor, el Filo y el Erudito, a partir del tronco del día; la Virtud Lunar y la Virtud Celeste, a partir del mes; y el vacío (공망) de la decena a la que pertenece el pilar del día.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="strength">
+        <h2 id="strength" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">4</span>Elementos y fuerza <span lang="ko" class="font-hanja text-body font-medium text-ink-2">오행 · 신강</span></h2>
+        <p class="m-0 text-small text-ink-2">Primero un recuento, después una puntuación ponderada.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">El equilibrio de elementos</b> cuenta los ocho caracteres que ves, tanto troncos como ramas.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">La fuerza</b> es una puntuación sobre 100: el animal del mes vale 40; el del día, 15; los demás troncos, 10 cada uno; y los demás animales, 7,5 cada uno. El elemento propio del maestro del día cuenta entero, y el que lo alimenta, al 85&nbsp;%. De 55 en adelante la carta es fuerte; de 40 hacia abajo, suave; y en medio, equilibrada. De ahí salen los elementos que te sientan bien: a un maestro del día fuerte le conviene lo que lo desgasta; a uno suave, lo que lo alimenta; y a una carta equilibrada, que aun así se inclina un poco hacia un lado del 50, le ayuda un apoyo ligero desde el lado contrario. Los elementos que no están en la carta no influyen en nada de esto.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="timing">
+        <h2 id="timing" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">5</span>Los ciclos <span lang="ko" class="font-hanja text-body font-medium text-ink-2">대운 · 세운 · 일진</span></h2>
+        <p class="m-0 text-small text-ink-2">Las décadas, la curva y los años, meses y días.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Las décadas</b> van hacia delante para los hombres nacidos en un año yang y las mujeres nacidas en un año yin, y hacia atrás en los demás casos. Para saber a qué edad empieza la primera se cuentan los días del calendario hasta el término solar más cercano, con los dos extremos incluidos, se divide entre tres y, si el resto es dos, se redondea hacia arriba; así salen las edades que muestran las apps coreanas de 만세력. Los dos extremos se fechan con el mismo reloj que usa el pilar del día.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">La curva de la suerte</b> puntúa cada década a partir de 50: sube o baja según lo bien que le sientan sus elementos a tu maestro del día, un poco por el carácter de su dios y otro poco por cómo se lleva su animal con el de tu día.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Los años, los meses y los días</b> se leen igual: el dios de su tronco da el tema, y su animal se compara con los de tu año y tu día en busca de choques, armonías (una de las seis armonías o una alianza con el animal central) y años de estrella. Si dices qué llena tus días (estudiar, trabajar, tu casa y tu familia, o entre una cosa y otra), el dios de cada día se lee también para los tres temas que más importan ahí, como los estudios, el dinero o el ánimo, con frases escritas de antemano para cada dios.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">La energía de un día</b> viene de su animal: la etapa de la vida (십이운성) en la que está ahí tu maestro del día, una de doce, de la semilla a la plenitud y al reposo. Con los diez temas salen sesenta días distintos. Una segunda frase dice si el elemento del día es uno en el que tu carta se apoya o uno que ya tiene de sobra.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Las horas y los meses de un año</b> tienen cada uno su propio pilar. Born Eight los puntúa con la regla que puntúa una década, y presenta como tu mejor hora la más alta de las doce del día. Es un uso nuestro de la regla de las décadas, no una tabla de los clásicos: tómalo como una sugerencia, no como un horario.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">El año cambia en Ipchun</b> (입춘, hacia el 4 de febrero), no el 1 de enero, así que la app lleva la cuenta atrás hasta ese día y lee el año desde entonces.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="match">
+        <h2 id="match" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">6</span>Dos personas <span lang="ko" class="font-hanja text-body font-medium text-ink-2">궁합</span></h2>
+        <p class="m-0 text-small text-ink-2">La puntuación de compatibilidad, a la vista.</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Estrellas de la pareja:</b> el dios que cada maestro del día es para el otro. Para una mujer, la estrella de la pareja es la del poder; para un hombre, la de la riqueza.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Vínculos entre las cartas:</b> todas las uniones y los choques entre los ocho pilares, ponderados por importancia: de pilar del día a pilar del día, ×2; animales del año, ×1,5; todo lo que toca un pilar del día, ×1; el resto, ×0,5.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">Regalos:</b> un elemento que no está en una carta y que la otra tiene al menos dos veces, y un maestro del día cuyo elemento le sienta bien al otro.</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">La puntuación</b> empieza en 50, suma todo lo anterior, se mantiene entre 5 y 97 y recibe un nombre, de Caótica a De manual.</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="data">
+        <h2 id="data" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">7</span>Adónde van tus datos <span lang="ko" class="font-hanja text-body font-medium text-ink-2">개인정보</span></h2>
+        <p class="m-0 text-body leading-relaxed">A ninguna parte. Todo se calcula en tu teléfono o en tu navegador, y nada se envía a un servidor: las tipografías y la lista de 34&nbsp;000 lugares de nacimiento vienen con la app. Un pueblo demasiado pequeño para la lista se busca en un mapa cuyas imágenes vienen de OpenFreeMap; tus datos nunca van con ellas. Lo que escribes se queda en tu dispositivo, igual que los días que sellas y las frases que anotas en ellos; Empezar de cero, en Ajustes, lo elimina todo. Una copia de seguridad, o un enlace que lleva tus datos a otro dispositivo, se crean en tu dispositivo y van solo adonde los envíes. Solo una cosa puede guardarse en otro sitio, y únicamente si activas la lectura diaria en el sitio web: la dirección que da tu navegador para las notificaciones, con tu hora, tu zona horaria y tu idioma. En <a href="privacy.es.html#daily" class="text-ink underline decoration-1 underline-offset-4">Privacidad</a> están los detalles.</p>
+        <p class="m-0 text-body leading-relaxed">Es por diversión, y lo decimos con franqueza.</p>
+      </section>
+
+      <hr class="m-0 border-0 border-t border-hairline" />
+
+      <section class="flex flex-col items-start gap-4" aria-labelledby="yours">
+        <h2 id="yours" class="m-0 font-display text-headline-sm leading-tight font-medium">Míralo en tu propia carta</h2>
+        <p class="m-0 text-body leading-relaxed">Basta con un minuto: el día en que naciste, la hora si la sabes y la ciudad.</p>
+        <a href="app/" class="inline-flex min-h-13 items-center justify-center rounded-control bg-action px-6 text-body font-semibold text-on-deep no-underline active:bg-action/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-seal">Leer mi carta</a>
+      </section>
+    </main>
+
+    <footer class="mx-auto flex max-w-2xl flex-col gap-2 px-6 pb-[calc(var(--inset-bottom)+2.5rem)] text-note leading-normal text-ink-2">
+      <nav aria-label="Páginas de Born Eight" class="flex flex-wrap gap-x-4 gap-y-1">
+        <a href="app/" class="text-ink underline decoration-1 underline-offset-4">La app</a>
+        <a href="what-is-saju.es.html" class="text-ink underline decoration-1 underline-offset-4">¿Qué es el Saju?</a>
+      </nav>
+      <nav data-langs aria-label="Otros idiomas" class="flex flex-wrap gap-x-4">
+        <a href="how-it-works.html" hreflang="en" lang="en" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">English</a>
+        <a href="how-it-works.pt.html" hreflang="pt-BR" lang="pt-BR" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Português (Brasil)</a>
+        <a href="how-it-works.de.html" hreflang="de" lang="de" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Deutsch</a>
+        <a href="how-it-works.pl.html" hreflang="pl" lang="pl" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Polski</a>
+        <a href="how-it-works.ko.html" hreflang="ko" lang="ko" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">한국어</a>
+        <a href="how-it-works.ja.html" hreflang="ja" lang="ja" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">日本語</a>
+        <a href="how-it-works.zh.html" hreflang="zh-Hans" lang="zh-Hans" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">简体中文</a>
+      </nav>
+      <p class="m-0">Lugares: GeoNames, CC BY 4.0. Mapa: OpenFreeMap, © OpenMapTiles, © colaboradores de OpenStreetMap. Tipografías: Hahmlet, Hanken Grotesk y Noto Serif KR, SIL Open Font License.</p>
+    </footer>
+  </body>
+</html>

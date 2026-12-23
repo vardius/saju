@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <script>try{var a=JSON.parse(localStorage.getItem("saju-settings")).state.appearance;if(a==="light"||a==="dark")document.documentElement.dataset.theme=a}catch(e){};try{var f={"small":0.9,"default":1,"large":1.15,"larger":1.3,"largest":1.5},s=JSON.parse(localStorage.getItem("saju-settings")).state.textSize;if(Object.prototype.hasOwnProperty.call(f,s))document.documentElement.style.setProperty("--type-own",f[s])}catch(e){}</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f2ed" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121010" />
+    <title>命盘是怎么排出来的 · Born Eight</title>
+    <meta name="description" content="Born Eight 怎么排四柱命盘：真实的节气、真太阳时、干支纪日、十神、身强身弱、大运、运势曲线和合盘。全部在你的设备上完成。" />
+    <meta name="author" content="Vardius" />
+    <meta property="og:title" content="命盘是怎么排出来的 · Born Eight" />
+    <meta property="og:description" content="真实的天文计算，传统的规则，公开的评分方法。你的出生信息不会离开你的设备。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://borneight.com/how-it-works.zh.html" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="alternate" hreflang="en" href="https://borneight.com/how-it-works.html" />
+    <link rel="alternate" hreflang="es" href="https://borneight.com/how-it-works.es.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://borneight.com/how-it-works.pt.html" />
+    <link rel="alternate" hreflang="de" href="https://borneight.com/how-it-works.de.html" />
+    <link rel="alternate" hreflang="pl" href="https://borneight.com/how-it-works.pl.html" />
+    <link rel="alternate" hreflang="ko" href="https://borneight.com/how-it-works.ko.html" />
+    <link rel="alternate" hreflang="ja" href="https://borneight.com/how-it-works.ja.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://borneight.com/how-it-works.zh.html" />
+    <link rel="alternate" hreflang="x-default" href="https://borneight.com/how-it-works.html" />
+    <script type="module" crossorigin src="/assets/index-DTYrnsZ-.js"></script>
+    <script type="module" crossorigin src="/assets/article-C7iMRwdD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CKLBW8xu.css">
+  </head>
+  <body>
+    <div aria-hidden="true" class="pointer-events-none fixed inset-x-0 top-0 z-50 bg-paper" style="height: max(4px, var(--inset-top))">
+      <div class="flex h-1 w-full"><span class="flex-1 bg-wood"></span><span class="flex-1 bg-fire"></span><span class="flex-1 bg-earth"></span><span class="box-border flex-1 border-y border-ink bg-metal"></span><span class="flex-1 bg-water"></span></div>
+    </div>
+
+    <header class="mx-auto flex max-w-2xl items-center justify-between gap-4 px-6 pt-[calc(var(--inset-top)+1.75rem)]">
+      <a href="./" class="inline-flex items-center gap-2.5 rounded-control text-ink no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-seal">
+        <img src="/icon.svg" alt="" aria-hidden="true" width="40" height="40" class="shrink-0" />
+        <span class="font-display text-title-sm font-semibold tracking-tight">Born Eight</span>
+      </a>
+      <a href="app/" class="inline-flex min-h-11 items-center gap-1 rounded-control px-2 text-small font-semibold text-ink underline decoration-1 underline-offset-4 focus-visible:outline-2 focus-visible:outline-seal">打开App</a>
+    </header>
+
+    <main class="mx-auto flex max-w-2xl flex-col gap-14 px-6 pt-12 pb-16">
+      <div class="relative flex flex-col gap-4 pr-8">
+        <p class="m-0 text-label font-semibold text-ink-2">背后的算法</p>
+        <h1 class="m-0 font-display text-display-sm leading-[1.05] font-medium tracking-tight">命盘是怎么排出来的</h1>
+        <p class="m-0 max-w-[34rem] text-title-sm leading-normal text-ink-2">真实的天文计算，传统的规则，公开的评分方法。全部在你的设备上完成。</p>
+        <span aria-hidden="true" lang="ko" class="pointer-events-none absolute top-1 right-0 font-hanja text-label leading-none font-medium tracking-[0.2em] text-ink-2 [writing-mode:vertical-rl]">계산하는 방법</span>
+      </div>
+
+      <section class="flex flex-col gap-4" aria-labelledby="moment">
+        <h2 id="moment" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">1</span>出生的那一刻 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">절기</span></h2>
+        <p class="m-0 text-small text-ink-2">年和月由太阳的位置决定。</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">太阳的位置按出生的那一刻精确计算。</b>用的是截断的VSOP87级数（Meeus《天文算法》中的标准方法），并计入章动、光行差和ΔT，算出的节气时刻与公布的相差约一分钟以内。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">新的一年从立春（입춘）开始</b>，也就是太阳到达315°的时候，通常在2月3日或4日。在这之前出生，算上一年。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">月份按十二个节来分</b>，太阳每走30°换一个月，不看公历月份。月干由年干按五虎遁推出。</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="solar">
+        <h2 id="solar" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">2</span>真太阳时 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">진태양시</span></h2>
+        <p class="m-0 text-small text-ink-2">先校正钟表时间，再定日柱和时柱。</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">出生地的经度</b>：每偏离时区中央经线一度，时间差四分钟。首尔比韩国的钟表时间慢32分钟左右。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">均时差</b>：再加上太阳随季节的快慢变化，由同一个太阳位置算出，前后最多约16分钟。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">时区和夏令时</b>来自你设备上的时区数据库，也包括历史上的规则，所以1955年生在首尔，或者夏天生在华沙，用的都是当时的时差。钟表拨快时跳过的时间，按调整前的时差来算（02:30变成夏令时03:30）；拨慢时重复的时间，取第一次。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">日柱在太阳时的午夜更换</b>，23:00–00:59是子时。如果你习惯不校正，在填写出生地点时有一个选项，可以直接用钟表时间。</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="table">
+        <h2 id="table" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">3</span>四柱和柱上的内容 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">십성 · 십이운성</span></h2>
+        <p class="m-0 text-small text-ink-2">先查传统的表，再谈解读。</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">日柱</b>按六十日一轮的干支纪日推算，以儒略日为基准（1949年10月1日是<span lang="zh-Hans">甲子</span>日）。时柱的地支看时辰，天干按五鼠遁推出；23:00到午夜的子时已经属于下一天的循环，所以时干跟着下一天走，日柱仍按当天算。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">十神</b>：把每个天干，以及每个地支藏干中的本气，按五行和阴阳与日主相比。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">十二长生</b>（십이운성）从日干出发，沿着地支排：阳干从<span lang="zh-Hans">长生</span>所在的地支顺行，阴干逆行。<b class="font-semibold">藏干</b>（지장간）按传统的余气、中气、本气顺序列出，各自标明十神，以及在日支上的长生阶段。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">柱与柱的关系</b>：天干有五合与相冲；地支有六合、三合、半合（必须带中间的那个生肖）、六冲、相刑、相破、相害、怨嗔和鬼门。已用一款韩国万年历（만세력）App的两张命盘核对过。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">神煞</b>（신살）用通行的表：桃花、驿马、华盖看年支和日支，天乙贵人、羊刃、文昌贵人看日干，月德贵人和天德贵人看月份，空亡（공망）看日柱所在的旬。</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="strength">
+        <h2 id="strength" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">4</span>五行与强弱 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">오행 · 신강</span></h2>
+        <p class="m-0 text-small text-ink-2">先数个数，再加权评分。</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">五行分布</b>：数的是看得见的八个字，天干地支都算。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">强弱</b>满分100分：月支占40分，日支15分，其余天干各10分，其余地支各7.5分。和日主同五行的计全分，生日主的按85%计。55分及以上是身强，40分及以下是身弱，中间是中和。对你有帮助的五行由此而来：身强的日主喜欢能泄力的，身弱的喜欢能生它的；中和的命盘也会以50分为界稍微偏向一边，就从另一边轻轻帮一把。命盘里缺哪个五行，不影响这个结果。</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="timing">
+        <h2 id="timing" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">5</span>运势 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">대운 · 세운 · 일진</span></h2>
+        <p class="m-0 text-small text-ink-2">大运、运势曲线，还有流年、流月和流日。</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">大运</b>：阳年出生的男性和阴年出生的女性顺排，其余逆排。起运的岁数，是数出到最近一个节的日历天数，首尾两天都算，再除以三，余二则进一，这样得到的岁数和韩国万年历（만세력）App显示的一致。首尾两天的日期，都按日柱所用的时间来定。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">运势曲线</b>：每一步大运从50分起算，先看它的五行和日主合不合，往上加或往下减，再按它的十神略作调整，最后看它的生肖和你日柱的生肖处得怎么样，也略作调整。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">流年、流月和流日</b>也是同样的读法：天干的十神给出主题，地支则和你的年支、日支对照，看有没有相冲、相合（六合，或带中间生肖的半合）和神煞。如果你选了平时在忙什么（在学习、在工作、在家陪家人或空档期），每天的十神还会从相关的三个话题来读，比如学习、金钱或心情，文字是为每个十神事先写好的。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">一天的能量</b>来自当天的生肖：看日主在那里处于十二长生（십이운성）的哪个阶段，从一颗种子，到最有力，再到休息。配上十种主题，就有六十种不同的日子。另有一句说明当天的五行，是对命盘有帮助的，还是命盘里已经很多的。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">时辰和一年里的月份</b>也各有自己的一柱。Born Eight 用给大运评分的规则给它们评分，十二时辰里分数最高的，就是当天最好的时辰。这是我们自己对大运规则的用法，不是古书里的表：当作一点提示就好，不是日程表。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">新的一年从立春开始</b>（입춘，2月4日前后），不是1月1日，所以App会倒数到那一天，并从那天起读新的一年。</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="match">
+        <h2 id="match" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">6</span>两个人 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">궁합</span></h2>
+        <p class="m-0 text-small text-ink-2">合盘分数，公开来算。</p>
+        <ul role="list" class="m-0 flex list-none flex-col gap-3 p-0">
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">配偶星：</b>两个日主对彼此来说各是哪个十神。女性以官杀为配偶星，男性以财星为配偶星。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">两张命盘的关系：</b>八根柱子之间的每一处相合与相冲，按轻重加权：日柱对日柱×2，生肖（年支）对生肖×1.5，凡是涉及日柱的×1，其余×0.5。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">互补：</b>一张命盘里没有的五行，另一张至少有两个；或者一方日主的五行，正好对另一方有帮助。</span></li>
+          <li class="flex gap-3 text-body leading-relaxed"><span aria-hidden="true" class="mt-[0.6em] size-1.5 shrink-0 bg-seal"></span><span><b class="font-semibold">分数</b>从50分起，加上以上各项，保持在5到97之间，再取个名字，从“鸡飞狗跳”到“教科书级”。</span></li>
+        </ul>
+      </section>
+
+      <section class="flex flex-col gap-4" aria-labelledby="data">
+        <h2 id="data" class="m-0 flex flex-wrap items-baseline gap-x-3 font-display text-headline-sm leading-tight font-medium"><span aria-hidden="true" class="text-title-sm text-seal">7</span>你的信息去了哪里 <span lang="ko" class="font-hanja text-body font-medium text-ink-2">개인정보</span></h2>
+        <p class="m-0 text-body leading-relaxed">哪儿也没去。一切都在你的手机或浏览器里计算，什么都不会发给服务器：字体和34,000个出生地点的列表都随App自带。列表里没有的小地方，可以在地图上找，地图图片来自OpenFreeMap，你的信息不会一起发送。你填写的内容留在你的设备上，盖过章的日子和写下的话也一样；在设置里选“重新开始”，就会全部移除。备份文件，或者把记录转移到另一台设备的链接，都在你的设备上生成，只会去你发送的地方。只有一样东西可能存在别处，而且只在你打开网站的每日运势之后：浏览器给出的通知地址，以及你选的时间、时区和语言。详情见<a href="privacy.zh.html#daily" class="text-ink underline decoration-1 underline-offset-4">隐私</a>。</p>
+        <p class="m-0 text-body leading-relaxed">图个乐，我们也直说。</p>
+      </section>
+
+      <hr class="m-0 border-0 border-t border-hairline" />
+
+      <section class="flex flex-col items-start gap-4" aria-labelledby="yours">
+        <h2 id="yours" class="m-0 font-display text-headline-sm leading-tight font-medium">在你自己的命盘上看看</h2>
+        <p class="m-0 text-body leading-relaxed">一分钟就够：出生日期、出生时间（知道的话）和城市。</p>
+        <a href="app/" class="inline-flex min-h-13 items-center justify-center rounded-control bg-action px-6 text-body font-semibold text-on-deep no-underline active:bg-action/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-seal">查看我的命盘</a>
+      </section>
+    </main>
+
+    <footer class="mx-auto flex max-w-2xl flex-col gap-2 px-6 pb-[calc(var(--inset-bottom)+2.5rem)] text-note leading-normal text-ink-2">
+      <nav aria-label="Born Eight 的页面" class="flex flex-wrap gap-x-4 gap-y-1">
+        <a href="app/" class="text-ink underline decoration-1 underline-offset-4">App</a>
+        <a href="what-is-saju.zh.html" class="text-ink underline decoration-1 underline-offset-4">四柱八字是什么？</a>
+      </nav>
+      <nav data-langs aria-label="其他语言" class="flex flex-wrap gap-x-4">
+        <a href="how-it-works.html" hreflang="en" lang="en" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">English</a>
+        <a href="how-it-works.es.html" hreflang="es" lang="es" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Español</a>
+        <a href="how-it-works.pt.html" hreflang="pt-BR" lang="pt-BR" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Português (Brasil)</a>
+        <a href="how-it-works.de.html" hreflang="de" lang="de" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Deutsch</a>
+        <a href="how-it-works.pl.html" hreflang="pl" lang="pl" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">Polski</a>
+        <a href="how-it-works.ko.html" hreflang="ko" lang="ko" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">한국어</a>
+        <a href="how-it-works.ja.html" hreflang="ja" lang="ja" class="inline-flex min-h-11 items-center text-ink underline decoration-1 underline-offset-4">日本語</a>
+      </nav>
+      <p class="m-0">地名数据：GeoNames，CC BY 4.0。地图：OpenFreeMap，© OpenMapTiles，© OpenStreetMap贡献者。字体：Hahmlet、Hanken Grotesk和Noto Serif KR，SIL Open Font License。</p>
+    </footer>
+  </body>
+</html>
